@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tell Them I'm Coming</title>
+<meta name="description" content="An Android app for women in a new city who don't know the language there. Two people talk through one phone, and it does what they agreed.">
+<meta property="og:title" content="Tell Them I'm Coming">
+<meta property="og:description" content="She speaks her language. Her phone speaks theirs, and does what they agreed.">
+<meta property="og:image" content="https://harishv27.github.io/tell-them-im-coming/pictures/share.jpg">
+<meta property="og:url" content="https://harishv27.github.io/tell-them-im-coming/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1B2A7A">
+<link rel="icon" href="pictures/icon.png">
+<style>
+:root{--ink:#1B2A7A;--coral:#FF6B4A;--dark:#15193A;--soft:#5A6080;--blush:#FFE9E3;--lilac:#E3E7FA;--paper:#F4F5FB;--mint:#DDEFE6;--side:24px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font:17px/1.55 "Avenir Next","Nunito Sans","Segoe UI",Roboto,system-ui,sans-serif;color:var(--dark);background:#fff;-webkit-font-smoothing:antialiased}
+.in{max-width:1080px;margin:0 auto;padding:0 var(--side)}
+h1,h2,h3{line-height:1.12;margin:0;font-weight:700;text-wrap:balance;letter-spacing:-.015em}
+h1{font-size:clamp(38px,6.4vw,66px)}
+h2{font-size:clamp(28px,4vw,42px)}
+h3{font-size:21px}
+p{margin:0;text-wrap:pretty}
+a{color:var(--ink)}
+section{padding:clamp(56px,8vw,96px) 0}
+.lead{color:var(--soft);font-size:19px;margin-top:14px;max-width:38em}
+header{background:var(--ink);color:#fff;overflow:hidden}
+nav{display:flex;align-items:center;gap:12px;padding-top:20px;font-weight:600}
+nav img{width:36px;height:36px;border-radius:10px;outline:1px solid #34439A}
+nav a{color:#fff;text-decoration:none;margin-left:auto;padding:10px 0}
+.hero{display:grid;grid-template-columns:1.25fr .75fr;gap:48px;align-items:end;padding-top:clamp(36px,6vw,72px)}
+.hero>div{padding-bottom:clamp(48px,7vw,88px)}
+.hero em{font-style:normal;color:#FFC2B3}
+.hero p{color:#C9D0F5;font-size:20px;margin-top:22px;max-width:30em}
+.phone{display:block;width:100%;max-width:290px;height:auto;border-radius:34px;border:7px solid var(--dark);background:var(--dark)}
+.hero .phone{margin:0 auto -70px;max-width:310px}
+.go{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.b{display:inline-flex;align-items:center;min-height:54px;padding:0 26px;border-radius:16px;background:var(--coral);color:var(--dark);font-weight:700;text-decoration:none}
+.b.two{background:#34439A;color:#fff}
+.b:hover{filter:brightness(1.07)}
+a:focus-visible,video:focus-visible,summary:focus-visible{outline:3px solid var(--coral);outline-offset:3px;border-radius:12px}
+video{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:24px;border:1px solid var(--lilac);margin-top:32px;background:#fff}
+.note{color:var(--soft);font-size:15px;margin-top:14px}
+.why{background:var(--blush)}
+.nums{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;margin-top:40px}
+.nums b{display:block;font-size:46px;line-height:1;color:var(--ink);margin-bottom:10px;letter-spacing:-.02em}
+.nums a{font-size:15px;display:inline-block;margin-top:6px}
+blockquote{margin:44px 0 0;padding:0 0 0 22px;border-left:4px solid var(--coral);font-size:21px;max-width:34em}
+.step{display:grid;grid-template-columns:1fr auto;gap:56px;align-items:center;padding:52px 0;border-top:1px solid var(--lilac)}
+.step:first-of-type{border:0}
+.step .pair{display:flex;gap:18px}
+.step .pair img{width:228px;border-radius:28px;border-width:6px}
+.step p{color:var(--soft);margin-top:12px;max-width:30em}
+.step ul{margin:18px 0 0;padding:0;list-style:none}
+.step li{padding-left:26px;position:relative;margin-top:8px}
+.step li:before{content:"";position:absolute;left:0;top:.58em;width:12px;height:4px;border-radius:2px;background:var(--coral)}
+.also{background:var(--paper)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:36px 40px;margin-top:40px}
+.grid p{color:var(--soft);margin-top:6px}
+.langs{display:flex;flex-wrap:wrap;gap:10px;margin:28px 0 0;padding:0;list-style:none}
+.langs li{background:var(--lilac);color:var(--ink);padding:9px 16px;border-radius:12px;font-weight:600}
+.get{background:var(--ink);color:#fff}
+.get .cols{display:grid;grid-template-columns:1fr 1fr;gap:56px;margin-top:36px}
+.get .lead,.get .note{color:#C9D0F5}
+.get a:not(.b){color:#FFC2B3}
+.get ol{margin:0;padding-left:22px}
+.get li{margin-top:12px}
+.get h3{margin-bottom:6px}
+#voice{display:inline-block;margin-top:22px;padding:12px 16px;border-radius:14px;background:#34439A;font-size:16px}
+code{font:13px/1.5 ui-monospace,Menlo,monospace;overflow-wrap:anywhere}
+.next{margin:32px 0 0;padding:0;list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:0 56px}
+.next li{padding:18px 0;border-top:1px solid var(--lilac)}
+.next span{color:var(--soft);display:block}
+details{border-top:1px solid var(--lilac);padding:4px 0}
+details:last-of-type{border-bottom:1px solid var(--lilac)}
+summary{cursor:pointer;font-weight:600;font-size:19px;padding:14px 0;min-height:44px}
+details div{color:var(--soft);padding:0 0 18px;max-width:44em}
+details p+p{margin-top:10px}
+footer{padding:36px 0 56px;color:var(--soft);font-size:15px}
+@media(max-width:860px){
+.hero,.step,.get .cols{grid-template-columns:1fr;gap:32px}
+.hero>div{padding-bottom:0}
+.nums,.grid,.next{grid-template-columns:1fr}
+.grid{gap:26px}
+.step{padding:40px 0}
+.step .pair{gap:12px}
+.step .pair img{width:calc(50% - 6px);max-width:228px;border-radius:22px;border-width:4px}
+.b{flex:1 1 auto;justify-content:center}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div class="in">
+<nav><img src="pictures/icon.png" alt="">Tell Them I'm Coming<a href="#get">Download</a></nav>
+<div class="hero">
+<div>
+<h1>She speaks her language. <em>Her phone speaks theirs.</em></h1>
+<p>An Android app for women in a new city who don't know the language there. It talks for two people, remembers what they agreed, and tells people when her day changes.</p>
+<div class="go"><a class="b" href="#video">Watch the demo</a><a class="b two" href="https://github.com/harishv27/tell-them-im-coming/releases/latest/download/tell-them-im-coming.apk">Download the app</a></div>
+</div>
+<img class="phone" src="pictures/talk.jpg" width="600" height="1333" alt="The app between two people. The far half of the screen is in Hindi and turned towards the other person. Her half is in Tamil.">
+</div>
+</div></header>
+
+<main>
+<section id="video"><div class="in">
+<h2>See it work</h2>
+<p class="lead">1 minute 41 seconds. A Tamil speaker asks about a room, runs late for work, and goes home.</p>
+<video controls playsinline preload="metadata" poster="pictures/poster.jpg" src="demo.mp4"></video>
+<p class="note">This is the real app on a test phone, with English captions. The people speaking are computer voices, their names are made up, and the helper's face is an AI character.</p>
+</div></section>
+
+<section class="why"><div class="in">
+<h2>She can cook, teach, nurse or sell. She can't say "I'll be late".</h2>
+<p class="lead">It began with a woman in my family who works in several homes. When one runs late, the next one waits, and she has no words to tell them. It is the same for any woman who moves: the landlord, the doctor, the shop, the bus.</p>
+<div class="nums">
+<div><b>47.9%</b>of women in India have moved from where they lived before. For men it is 10.7%.<br><a href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=2222097&reg=48&lang=2">Government survey, 2020-21</a></div>
+<div><b>7.2%</b>of those women moved to another state, where the language often changes.<br><a href="https://factly.in/data-plfs-migration-report-indicates-that-more-than-70-in-india-migrate-due-to-marriage/">Same survey, by Factly</a></div>
+<div><b>Language</b>was a key barrier to mother and child health care in a study of migrant women in Bengaluru.<br><a href="https://www.ijcmph.com/index.php/ijcmph/article/view/15044">IJCMPH, May 2026</a></div>
+</div>
+<blockquote>Translators carry your words. This one also does what you agreed.</blockquote>
+</div></section>
+
+<section><div class="in">
+<h2>From the first talk to getting home</h2>
+<div class="step">
+<div><h3>Talk together</h3>
+<p>The phone lies between two people. Each has half of the screen, in their own language, and hears the other's words in it.</p>
+<ul><li>The coloured half shows whose turn it is</li><li>What they agreed is listed at the end, with the day and time</li><li>She saves it, and gets a reminder</li></ul></div>
+<div class="pair"><img class="phone" loading="lazy" src="pictures/talk.jpg" width="600" height="1333" alt="The rent answer, shown in Hindi for the owner and in Tamil for her"><img class="phone" loading="lazy" src="pictures/agreed.jpg" width="600" height="1333" alt="What they agreed: tomorrow at 11, rent 8,000 rupees, with a Save button"></div>
+</div>
+<div class="step">
+<div><h3>Tell them</h3>
+<p>She says "I'll be half an hour late" in her language. The helper works out who is waiting and asks her first.</p>
+<ul><li>After her yes, a normal SMS goes from her own SIM, in their language</li><li>They need no app and no internet</li><li>Their reply is read to her in her language</li></ul></div>
+<div class="pair"><img class="phone" loading="lazy" src="pictures/late.jpg" width="600" height="1333" alt="The helper asks in Tamil before sending an English text about being late"><img class="phone" loading="lazy" src="pictures/reply.jpg" width="600" height="1333" alt="The English reply, told to her in Tamil"></div>
+</div>
+<div class="step">
+<div><h3>Get home safe</h3>
+<p>One touch tells her family she has left, with a map link. The phone tells them again when she is home.</p>
+<ul><li>Location is used for that one trip only</li><li>She starts it, and can stop it at any time</li></ul></div>
+<div class="pair"><img class="phone" loading="lazy" src="pictures/home.jpg" width="600" height="1333" alt="The text to her family, before she presses Send"><img class="phone" loading="lazy" src="pictures/way.jpg" width="600" height="1333" alt="On the way home, about 9 minutes left"></div>
+</div>
+</div></section>
+
+<section class="also"><div class="in">
+<h2>Her whole day, by voice or touch</h2>
+<div class="grid">
+<div><h3>Leave</h3><p>"I'm not coming tomorrow." Everyone who expects her that day is told.</p></div>
+<div><h3>Salary book</h3><p>Days worked, days off, advances and extra work, for each place. She asks "How much is left?" and hears it.</p></div>
+<div><h3>Set up by talking</h3><p>She tells it where she works, when, and the pay. She picks the phone number by touch.</p></div>
+<div><h3>Without internet</h3><p>Late and leave have large buttons. They work by SMS alone.</p></div>
+<div><h3>Her yes comes first</h3><p>Nothing is sent until she says or presses yes. "Sent" is said only when the phone reports it.</p></div>
+<div><h3>Her app, her data</h3><p>Homes, money and messages are saved on her phone, not on a server of ours. No employer sets it up or sees it.</p></div>
+</div>
+<ul class="langs"><li lang="ta">தமிழ்</li><li lang="hi">हिंदी</li><li>English</li><li lang="te">తెలుగు</li><li lang="kn">ಕನ್ನಡ</li><li lang="ml">മലയാളം</li><li lang="mr">मराठी</li><li lang="bn">বাংলা</li><li lang="gu">ગુજરાતી</li><li lang="pa">ਪੰਜਾਬੀ</li><li lang="or">ଓଡ଼ିଆ</li></ul>
+</div></section>
+
+<section class="get" id="get"><div class="in">
+<h2>Try it on your phone</h2>
+<p class="lead">Android 8 or newer. Version 0.9, 26 MB, free.</p>
+<div class="go"><a class="b" href="https://github.com/harishv27/tell-them-im-coming/releases/latest/download/tell-them-im-coming.apk">Download the APK</a></div>
+<p id="voice" role="status">Checking if the voice helper is online…</p>
+<div class="cols">
+<div><h3>Install</h3><ol><li>Open the downloaded file on your phone.</li><li>Android asks to allow installing from your browser. Allow it, then install. It may warn you, because the app isn't from the Play Store.</li><li>Choose a language and write your name.</li><li>To try the texts, save <strong>your own or a friend's number</strong>. It sends real SMS from your SIM, and your operator may charge for them.</li></ol></div>
+<div><h3>What it asks for</h3><ol><li><strong>Microphone</strong>, while you talk to the helper.</li><li><strong>SMS</strong>, to send the texts you say yes to.</li><li><strong>Location</strong>, for one trip that you start.</li><li><strong>Notifications</strong>, for reminders.</li></ol>
+<p class="note">Google blocks downloaded apps in India that ask to receive SMS, to stop fraud. So this download can't read replies aloud and doesn't offer "reply 1" on the way home. The version in the video can.</p></div>
+</div>
+<p class="note">SHA-256 of the file: <code>e37908ed275a447f21fcfc4a69feefbb0f3f1412484827ee21cbd8d33272f25b</code></p>
+</div></section>
+
+<section><div class="in">
+<h2>What comes next</h2>
+<p class="lead">These are not in the app yet.</p>
+<ul class="next">
+<li><strong>Help button</strong><span>One touch for 112, the women's helpline 181, or a text to family.</span></li>
+<li><strong>Show my address</strong><span>Huge local letters for the auto driver, read aloud, without internet.</span></li>
+<li><strong>Text them what we agreed</strong><span>Both people get the same words, each in their own language.</span></li>
+<li><strong>Ready questions</strong><span>For the doctor, the landlord, the school and the bank.</span></li>
+<li><strong>Read this for me</strong><span>A photo of a bill or notice: what is it, how much, by when?</span></li>
+<li><strong>A number to call</strong><span>For women who don't have a smartphone.</span></li>
+</ul>
+</div></section>
+
+<section style="padding-top:0"><div class="in">
+<h2 style="margin-bottom:24px">Good to know</h2>
+<details><summary>How does Voqalize make this work?</summary><div><p>Voqalize carries the live call: it hears her, knows when she has finished, and speaks in her language. It also moves the helper's face.</p><p>Our own helper decides what happens. It keeps asking until it knows who, when and how much, and waits for a clear yes. Then it tells the app to act: send a text, write in the salary book, open a page, or start Talk together.</p></div></details>
+<details><summary>What leaves the phone?</summary><div><p>During a call, her voice goes to Voqalize. Her words go to Google Gemini to be sorted and translated. So do the names, times and amounts that the talk needs, and replies from people she saved.</p><p>Phone numbers and places are never sent to the helper or the AI. We don't ask for a recording of the call. This page has no ads and no tracking.</p></div></details>
+<details><summary>What is not proven yet?</summary><div><p>It was tested with computer voices on a test phone, and with a few first calls on a real one. No woman in this situation has used it in daily life yet, and no native speaker has checked the words in every language.</p><p>Translation can be wrong. For health, police or legal matters, please also ask a person you trust.</p><p>The voice helper can talk with one person at a time.</p></div></details>
+<details><summary>What is it built with?</summary><div><p>Kotlin and Jetpack Compose on Android, and Python with FastAPI for the helper. Voice, speech and the AI face are by <a href="https://voqalize.com">Voqalize</a>. Google Gemini sorts and translates.</p></div></details>
+</div></section>
+</main>
+<footer><div class="in">Made by <a href="https://github.com/harishv27">Harish</a> for the Developers Assemble buildathon by Voqalize, December 2026.</div></footer>
+<script>
+const says = t => document.getElementById("voice").textContent = t;
+const off = "The voice helper is offline right now, so talking won't start. Late, leave, going home and the salary book work by touch.";
+fetch("voice.json", {cache: "no-store"}).then(r => r.json()).then(v => says(v.server ? "The voice helper is switched on. If it is busy with someone else, try again in a minute." : off)).catch(() => says(off));
+</script>
+</body>
+</html>

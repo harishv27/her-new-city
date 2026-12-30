@@ -2,15 +2,16 @@
 
 **[Website, demo video and download](https://harishv27.github.io/her-new-city/)**
 
-An Android app for women who move to a new city or state in India. She finds other women there, finds work through them, and
-talks with people whose language she doesn't know. When her day changes, it tells the people who are waiting, by normal SMS in
-their language, after her yes.
+An Android app for women who move to a new city or state in India and don't know the language there. Her phone speaks for both
+people, says what was forgotten, and takes a yes from each. The other person gets a copy by normal SMS and needs no app.
+If less is paid than agreed, it writes a polite text, and she decides if it goes.
 
-[![The women's group and an introduction in the app](pictures/share.jpg)](https://harishv27.github.io/her-new-city/)
+[![One phone between two people, and the terms both said yes to](pictures/share.jpg)](https://harishv27.github.io/her-new-city/)
 
 - **Voice agent:** [Voqalize](https://voqalize.com)
 - **Sorting and translation:** Google Gemini
 - **App:** Kotlin, Jetpack Compose. **Helper:** Python, FastAPI.
+- **How it is built:** [architecture diagram](https://harishv27.github.io/her-new-city/#how)
 - **Languages:** Tamil, Hindi, English, Telugu, Kannada, Malayalam, Marathi, Bengali, Gujarati, Punjabi, Odia
 
 The records and reports behind it are on the website under "Why we build this". What isn't proven yet is under "Good to know".

@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Her New City</title>
-<meta name="description" content="An Android app for women who move to a new city or state in India. She finds other women there, finds work through them, and talks with people whose language she doesn't know.">
+<meta name="description" content="An Android app for women who move to a new city or state in India. Her phone speaks for her with people whose language she doesn't know, remembers what was agreed, and helps when it is not kept.">
 <meta property="og:title" content="Her New City">
-<meta property="og:description" content="New place. Not alone. Women who help her find work, and a voice that speaks the local language for her.">
+<meta property="og:description" content="Two people, two languages, one phone. Both say yes, both get a copy.">
 <meta property="og:image" content="https://harishv27.github.io/her-new-city/pictures/share.jpg">
 <meta property="og:url" content="https://harishv27.github.io/her-new-city/">
 <meta property="og:type" content="website">
@@ -75,6 +75,7 @@ blockquote{margin:44px 0 0;padding:0 0 0 22px;border-left:4px solid var(--coral)
 .also{background:var(--paper)}
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:36px 40px;margin-top:40px}
 .grid p{color:var(--soft);margin-top:6px}
+.map{margin-top:32px;overflow-x:auto;border-radius:24px}.map img{display:block;width:100%;min-width:760px;height:auto}
 .langs{display:flex;flex-wrap:wrap;gap:10px;margin:28px 0 0;padding:0;list-style:none}
 .langs li{background:var(--lilac);color:var(--ink);padding:9px 16px;border-radius:12px;font-weight:600}
 .get{background:var(--ink);color:#fff}
@@ -115,11 +116,11 @@ footer{padding:36px 0 56px;color:var(--soft);font-size:15px}
 <nav><img src="pictures/icon.png" alt="">Her New City<a href="#get">Download</a></nav>
 <div class="hero">
 <div>
-<h1>She moved to a new city. <em>She knows nobody, and not the language.</em></h1>
-<p>Who does she ask for work? Who tells her which owner is good? Her New City is an Android app that gives her women to ask, and a voice that speaks the local language for her.</p>
+<h1>She found work in a new city. <em>Nobody wrote down what was agreed.</em></h1>
+<p>She speaks Hindi, the owner speaks Tamil. At the end of the month the money is less, and she has nothing to show. With Her New City her phone speaks for her, remembers what was agreed, and helps when it is not kept.</p>
 <div class="go"><a class="b" href="#video">Watch the demo</a><a class="b two" href="https://github.com/harishv27/her-new-city/releases/latest/download/her-new-city.apk">Download the app</a></div>
 </div>
-<img class="phone" src="pictures/group.jpg" width="600" height="1333" alt="The women's group of Chennai. A Bengali and a Tamil woman wrote in their own languages, and Meena reads both in Hindi.">
+<img class="phone" src="pictures/terms.jpg" width="600" height="1333" alt="One phone between two people. The owner reads the terms in Tamil and is asked if they are right. Meena sees the same terms in Hindi.">
 <ul class="facts">
 <li><b>47.9%</b>of women in India have moved from where they lived before. For men it is 10.7%.<br><a href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=1833854">Government survey, 2020-21</a></li>
 <li><b>64 lakh</b>women were counted as migrant workers in the 2011 census.<br><a href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=1907685">Labour Ministry, in the Rajya Sabha</a></li>
@@ -131,7 +132,7 @@ footer{padding:36px 0 56px;color:var(--soft);font-size:15px}
 <main>
 <section class="why" id="why"><div class="in">
 <h2>Why we build this</h2>
-<p class="lead">It began with a woman in my family who works in several homes. Then we read the records. The same three things come back: work is found through people, the newcomer has no people, and the language shuts her out.</p>
+<p class="lead">It began with a woman in my family who works in several homes. Then we read the records. The same things come back: the language shuts her out, work comes through people she doesn't know yet, and what was promised is hard to prove.</p>
 <ul class="press">
 <li><h3>Work comes through people</h3><p>A woman new in Mumbai was refused a place to stay and spent the day in a market, asking strangers for work. Later, a better job came through a friend.</p><a href="https://scroll.in/article/1029104/mumbai-through-the-eyes-of-four-adivasi-women-workers">Scroll, 2022</a></li>
 <li><h3>Alone, she depends on agents</h3><p>Researchers who spoke with 21 women in Odisha found live-in workers cut off from support, and hired through chains of agents nobody answers for.</p><a href="https://lshtm.ac.uk/files/swift-india_briefing_2_2017.pdf">LSHTM, 2017</a></li>
@@ -146,23 +147,44 @@ footer{padding:36px 0 56px;color:var(--soft);font-size:15px}
 <section><div class="in">
 <h2>How it gets easier for her</h2>
 <table class="easy"><thead><tr><th>Her problem</th><th>With the app</th></tr></thead><tbody>
+<tr><td>She can't talk to the owner, the landlord or the doctor.</td><td>The phone lies between them and speaks for both.</td></tr>
+<tr><td>She forgets to ask, and finds out too late.</td><td>For a job, it tells her what was not talked about: pay, time, days off, first day. On her yes it asks for her.</td></tr>
+<tr><td>Nothing is written down.</td><td>Each hears the terms in their own language, and both say yes. The owner gets a copy by normal SMS.</td></tr>
+<tr><td>The money is less than agreed.</td><td>It quotes what was agreed, works out the difference and writes a polite text. She decides if it goes.</td></tr>
 <tr><td>She knows nobody.</td><td>A group chat with the women of her city. Everyone writes in her own language, and she reads it in hers.</td></tr>
 <tr><td>She doesn't know who gives work.</td><td>She says "I'm looking for work". Her card goes to the group, and a woman who knows an owner shares it with her alone.</td></tr>
 <tr><td>She can't introduce herself.</td><td>The app writes to the owner in the owner's language: who she is, what work she knows, when she can come.</td></tr>
-<tr><td>She can't talk to the owner, the landlord or the doctor.</td><td>The phone lies between them and speaks for both.</td></tr>
 <tr><td>She can't read well.</td><td>She talks. Questions are read aloud and answered by voice or by touching a picture.</td></tr>
 </tbody></table>
 </div></section>
 
 <section id="video" class="also"><div class="in">
 <h2>See it work</h2>
-<p class="lead">2 minutes 10 seconds. Meena from Bihar looks for work in Chennai. Selvi talks with an owner, runs late, and goes home.</p>
+<p class="lead">2 minutes 14 seconds. Meena and an owner agree on a job in two languages. Later the money is less.</p>
 <video controls playsinline preload="metadata" poster="pictures/poster.jpg" src="demo.mp4"></video>
 <p class="note">This is the real app on a test phone, with English captions. All the people are made up. Their voices are computer voices, and the helper's face is an AI character.</p>
 </div></section>
 
 <section><div class="in">
-<h2>From the first day to a normal day</h2>
+<h2>From the first talk to a normal day</h2>
+<div class="step">
+<div><h3>Talk together</h3>
+<p>The phone lies between two people. Each has half of the screen, in their own language, and hears the other in it.</p>
+<ul><li>The coloured half shows whose turn it is</li><li>Before a job is settled, it says what was forgotten</li><li>The other person needs no app and no account</li></ul></div>
+<div class="pair"><img class="phone" loading="lazy" src="pictures/talk.jpg" width="600" height="1333" alt="The owner's offer of 5,000 rupees a month, in Tamil for the owner and in Hindi for Meena"><img class="phone" loading="lazy" src="pictures/forgot.jpg" width="600" height="1333" alt="The phone tells Meena that days off and the first day were not talked about, and asks if it should ask"></div>
+</div>
+<div class="step">
+<div><h3>Two yeses, and a copy</h3>
+<p>The phone reads the terms to the owner in Tamil and to Meena in Hindi. "Yes, but 6,000" is not a yes: then they talk on.</p>
+<ul><li>The owner gets the same terms by normal SMS</li><li>The job becomes a place in her day, with time, days off and pay</li><li>It is a record of what both said, not a legal contract</li></ul></div>
+<div class="pair"><img class="phone" loading="lazy" src="pictures/agreed.jpg" width="600" height="1333" alt="Both said yes: pay, time, day off and first day, each in Hindi and in Tamil"><img class="phone" loading="lazy" src="pictures/copy.jpg" width="600" height="1333" alt="The copy for the owner in Tamil, waiting for Meena's yes"></div>
+</div>
+<div class="step">
+<div><h3>When it is not kept</h3>
+<p>She got 4,200 instead of 5,000. She touches "I got less", or says it.</p>
+<ul><li>It quotes what was agreed, and when</li><li>It works out that 800 rupees are still to come</li><li>The text is polite, in the owner's language, and goes only after her yes</li></ul></div>
+<div class="pair"><img class="phone" loading="lazy" src="pictures/less.jpg" width="600" height="1333" alt="She types the 4,200 rupees she really got"><img class="phone" loading="lazy" src="pictures/polite.jpg" width="600" height="1333" alt="The polite text about the missing 800 rupees, before she sends it"></div>
+</div>
 <div class="step">
 <div><h3>Find your women</h3>
 <p>It opens like the chat apps she knows. Meena speaks Hindi. Farida wrote in Bengali and Lakshmi in Tamil, and she reads both.</p>
@@ -176,12 +198,6 @@ footer{padding:36px 0 56px;color:var(--soft);font-size:15px}
 <div class="pair"><img class="phone" loading="lazy" src="pictures/intro.jpg" width="600" height="1333" alt="The introduction, in Hindi for her and in Tamil for the owner"><img class="phone" loading="lazy" src="pictures/answer.jpg" width="600" height="1333" alt="The owner answered in English and she reads it in Hindi"></div>
 </div>
 <div class="step">
-<div><h3>Talk together</h3>
-<p>The phone lies between two people. Each has half of the screen, in their own language, and hears the other in it.</p>
-<ul><li>The coloured half shows whose turn it is</li><li>What they agreed is listed at the end, with day and time</li><li>She saves it, and gets a reminder</li></ul></div>
-<div class="pair"><img class="phone" loading="lazy" src="pictures/talk.jpg" width="600" height="1333" alt="The rent answer, shown in Hindi for the owner and in Tamil for her"><img class="phone" loading="lazy" src="pictures/agreed.jpg" width="600" height="1333" alt="What they agreed: tomorrow at 11, rent 8,000 rupees, with a Save button"></div>
-</div>
-<div class="step">
 <div><h3>Keep the work</h3>
 <p>"I'll be half an hour late." She says it in her language, and the people who wait are told in theirs.</p>
 <ul><li>Late, leave, days worked, salary and advances, by voice or touch</li><li>On the way home, one touch tells her family, with a map link</li><li>Late and leave work without internet</li></ul></div>
@@ -191,16 +207,17 @@ footer{padding:36px 0 56px;color:var(--soft);font-size:15px}
 
 <section class="also"><div class="in">
 <h2>Doesn't this exist already?</h2>
-<p class="lead">We searched the web and app stores on 29 December 2026 and read about the closest ones. Good parts exist.</p>
+<p class="lead">We searched the web and app stores on 29 and 30 December 2026 and read about the closest ones. Good parts exist.</p>
 <table class="easy who"><thead><tr><th>Who</th><th>What they do well</th><th>What we didn't find there</th></tr></thead><tbody>
+<tr><td><a href="https://kaamsakshi.vercel.app/">KaamSakshi</a></td><td>A voice work diary for domestic workers, job search on a map, and terms both sides confirm</td><td>A live talk between two languages, and an owner without the app. We didn't see the pages behind its login</td></tr>
 <tr><td><a href="https://galpal.in/">Galpal</a></td><td>Women-only friendships for women new in Bengaluru</td><td>Work, other languages</td></tr>
 <tr><td><a href="https://sheroes.com/">SHEROES</a></td><td>A large women-only network with support and jobs</td><td>An introduction to an owner in the owner's language</td></tr>
 <tr><td><a href="https://play.google.com/store/apps/details?id=com.apnatime&amp;hl=en_IN">apna</a></td><td>Jobs, and groups by trade</td><td>A group of the women in her city</td></tr>
 <tr><td><a href="https://indialabourline.org/">India Labourline</a></td><td>Free legal help when wages are not paid</td><td>Finding work, other women</td></tr>
 <tr><td><a href="https://play.google.com/store/apps/details?id=com.dibd.bhashini&amp;hl=en_IN">Bhashini</a></td><td>The government's free translator</td><td>Anything after the translation</td></tr>
-<tr class="us"><td>Her New City</td><td>Women, work and language in one app, by voice</td><td>Still to prove with real women</td></tr>
+<tr class="us"><td>Her New City</td><td>The phone speaks for both, both say yes, and the owner needs no app</td><td>Still to prove with real women</td></tr>
 </tbody></table>
-<p class="big">We found no app that brings all three together for a woman who moved for work and doesn't know the language.</p>
+<p class="big">We found no app that does the whole chain: speak for both, ask what was forgotten, take a yes from both, and send the copy by normal SMS.</p>
 </div></section>
 
 <section><div class="in">
@@ -216,9 +233,15 @@ footer{padding:36px 0 56px;color:var(--soft);font-size:15px}
 <ul class="langs"><li lang="ta">தமிழ்</li><li lang="hi">हिंदी</li><li>English</li><li lang="te">తెలుగు</li><li lang="kn">ಕನ್ನಡ</li><li lang="ml">മലയാളം</li><li lang="mr">मराठी</li><li lang="bn">বাংলা</li><li lang="gu">ગુજરાતી</li><li lang="pa">ਪੰਜਾਬੀ</li><li lang="or">ଓଡ଼ିଆ</li></ul>
 </div></section>
 
+<section class="also" id="how"><div class="in">
+<h2>How it is built</h2>
+<p class="lead">The phone keeps the truth and sends the texts. The AI only sorts what was meant and translates. Normal code decides, counts and waits for her yes.</p>
+<div class="map" tabindex="0" role="region" aria-label="Architecture diagram, can be scrolled sideways"><img loading="lazy" src="pictures/architecture.svg" width="1280" height="848" alt="Her Android phone talks with Voqalize by live audio. Voqalize sends her words to our voice helper, which asks Google Gemini what she meant and tells the phone what to show and say. After her yes, the phone sends a normal SMS from her own SIM."></div>
+</div></section>
+
 <section class="get" id="get"><div class="in">
 <h2>Try it on your phone</h2>
-<p class="lead">Android 8 or newer. Version 1.0.0, 26 MB, free.</p>
+<p class="lead">Android 8 or newer. Version 1.1.0, 26 MB, free.</p>
 <div class="go"><a class="b" href="https://github.com/harishv27/her-new-city/releases/latest/download/her-new-city.apk">Download the APK</a></div>
 <p id="voice" role="status">Checking if the group and the voice helper are online…</p>
 <div class="cols">
@@ -226,14 +249,14 @@ footer{padding:36px 0 56px;color:var(--soft);font-size:15px}
 <div><h3>What it asks for</h3><ol><li><strong>Microphone</strong>, while you talk.</li><li><strong>SMS</strong>, to send the texts you say yes to.</li><li><strong>Location</strong>, for one trip that you start.</li><li><strong>Notifications</strong>, for reminders.</li></ol>
 <p class="note">Google blocks downloaded apps in India that ask to receive SMS, to stop fraud. So in this download an owner's answer comes to your normal SMS app. The version in the video shows it in the chat.</p></div>
 </div>
-<p class="note">SHA-256 of the file: <code>85e78c92f6ea645c4d95920cc509a50733aa87ae9bc6db4a8093d94194738808</code></p>
+<p class="note">SHA-256 of the file: <code>ca99f0945a57fb099419737fbf2b1d1c209ebc90d1fba226e736ed3ceab92147</code></p>
 </div></section>
 
 <section><div class="in">
 <h2 style="margin-bottom:24px">Good to know</h2>
-<details><summary>How does Voqalize make this work?</summary><div><p>Voqalize carries the live call: it hears her, knows when she has finished, and speaks in her language. It also moves the helper's face.</p><p>Our own helper decides what happens. "I'm looking for work" opens the group with her card ready. "I'll be late" writes to the people who wait. It keeps asking until it knows who, when and how much, and waits for a clear yes.</p></div></details>
-<details><summary>What is not proven yet?</summary><div><p>No woman in this situation has used it in daily life yet. It was tested with computer voices on test phones, and an earlier version with a few calls on a real one. No native speaker has checked the words in every language.</p><p><strong>Nobody checks who joins the group.</strong> Before real use, an NGO or a women's group must run it. While the group is offline or empty, the app shows examples, marked as examples.</p><p>Translation can be wrong. For health, police or legal matters, please also ask a person you trust.</p></div></details>
-<details><summary>What leaves the phone?</summary><div><p>In a call, her voice goes to Voqalize. Her words, group messages and owners' replies go to Google Gemini to be sorted and translated, with the names, times and amounts that are needed.</p><p>The group sees her name, home state, city and work. An owner that one woman shares with another passes through our helper with name and number, and only when she says the owner agreed. Her own number and her places are never sent to the helper. This page has no ads and no tracking.</p></div></details>
+<details><summary>How does Voqalize make this work?</summary><div><p>Voqalize carries the live call: it hears her, knows when she has finished, and speaks in her language. It also moves the helper's face.</p><p>Our own helper decides what happens. In a talk between two people it changes its ears, its voice and its face with whose turn it is, notices what was forgotten, and takes a yes from each. "I'll be late" writes to the people who wait. It keeps asking until it knows who, when and how much, and waits for a clear yes.</p></div></details>
+<details><summary>What is not proven yet?</summary><div><p>No woman in this situation has used it in daily life yet. It was tested with computer voices on test phones, and an earlier version with a few calls on a real one. No native speaker has checked the words in every language.</p><p><strong>Nobody checks who joins the group.</strong> Before real use, an NGO or a women's group must run it. While the group is offline or empty, the app shows examples, marked as examples.</p><p>Translation can be wrong. An agreement here is a record of what both said, not a legal contract. For health, police or legal matters, please also ask a person you trust.</p></div></details>
+<details><summary>What leaves the phone?</summary><div><p>In a call, her voice goes to Voqalize. Her words, group messages and owners' replies go to Google Gemini to be sorted and translated, with the names, times and amounts that are needed.</p><p>In a talk between two people, what both say goes the same way.</p><p>The group sees her name, home state, city and work. An owner that one woman shares with another passes through our helper with name and number, and only when she says the owner agreed. Her own number and her places are never sent to the helper. This page has no ads and no tracking.</p></div></details>
 <details><summary>What comes next?</summary><div><p>A partner who checks who joins. "Show my address" in large local letters for the auto driver. Ready questions for the doctor, the landlord and the bank. A photo of a bill, explained. A number to call, for women without a smartphone.</p></div></details>
 <details><summary>What is it built with?</summary><div><p>Kotlin and Jetpack Compose on Android, and Python with FastAPI for the helper. Voice, speech and the AI face are by <a href="https://voqalize.com">Voqalize</a>. Google Gemini sorts and translates.</p></div></details>
 </div></section>
@@ -241,7 +264,7 @@ footer{padding:36px 0 56px;color:var(--soft);font-size:15px}
 <footer><div class="in">Made by <a href="https://github.com/harishv27">Harish</a> for the Developers Assemble buildathon by Voqalize, December 2026.</div></footer>
 <script>
 const says = t => document.getElementById("voice").textContent = t;
-const off = "The group and the voice helper are offline right now. The app shows example messages, and late, leave, going home and the salary book work by touch.";
+const off = "The group and the voice helper are offline right now, so Talk together works only in the video for the moment. The app shows example messages, and late, leave, going home and the salary book work by touch.";
 fetch("voice.json", {cache: "no-store"}).then(r => r.json()).then(v => says(v.server ? "The group and the voice helper are switched on. The helper talks with one person at a time, so try again in a minute if it is busy." : off)).catch(() => says(off));
 </script>
 </body>

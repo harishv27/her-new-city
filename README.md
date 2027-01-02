@@ -15,7 +15,7 @@ It also reads shared messages and photos of notices or bills aloud, and has the 
 - **How it is built:** [architecture diagram](https://harishv27.github.io/her-new-city/#how)
 - **Languages:** Tamil, Hindi, English, Telugu, Kannada, Malayalam, Marathi, Bengali, Gujarati, Punjabi, Odia
 
-The records and reports behind it are on the website under "Why we build this". What isn't proven yet is under "Good to know".
+The records and reports behind it are on the website under "Why we build this". What to know before using it is under "Good to know".
 This repository holds the website. There is no public download: to try the app, write to harishvelayutham.in@gmail.com. The app sends real SMS from your SIM, so try it with your own number.
 Until version 0.9.1 it was called Tell Them I'm Coming.
 

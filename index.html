@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Her New City</title>
-<meta name="description" content="An Android app for women who move to a new city or state in India. The women of her city are in it, and a voice agent of her own that speaks for her in the languages around her.">
+<meta name="description" content="An Android app for women who move to a new city in India. A voice agent works inside it in 11 languages: it speaks for her, writes for her and gets her work done, always after her yes.">
 <meta property="og:title" content="Her New City">
-<meta property="og:description" content="She speaks Tamil. Her new city doesn't. The women of her city, and a voice agent of her own.">
+<meta property="og:description" content="She speaks her language. Her agent speaks the city's. An Android app with a voice agent inside, in 11 languages.">
 <meta property="og:image" content="https://harishv27.github.io/her-new-city/pictures/share.jpg">
 <meta property="og:url" content="https://harishv27.github.io/her-new-city/">
 <meta property="og:type" content="website">
@@ -79,6 +79,22 @@ blockquote{margin:44px 0 0;padding:0 0 0 22px;border-left:4px solid var(--taxi);
 .langs{display:flex;flex-wrap:wrap;gap:10px;margin:28px 0 0;padding:0;list-style:none}
 .langs li{background:var(--lilac);color:var(--ink);padding:9px 16px;border-radius:12px;font-weight:600}
 .get{background:var(--ink);color:#fff}
+.all{grid-column:1/-1;display:flex;align-items:center;gap:20px 36px;border-top:1px solid #3A3E49;padding-top:28px}
+.hero .all p{margin:0;flex:0 0 250px;font-size:17px;line-height:1.4}.all b{display:block;color:#fff;font-size:30px;line-height:1.15;letter-spacing:-.02em;margin-bottom:4px}
+.all .langs{margin:0}.all .langs li{background:#2A2D36;color:#fff}
+.pick{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:36px}
+.pick label{display:block;font-weight:600;margin-bottom:8px}
+.pick select{font-family:inherit;font-size:18px;font-weight:600;color:var(--ink);width:100%;min-height:52px;padding:0 44px 0 16px;border:2px solid var(--ink);border-radius:14px;appearance:none;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9'%3E%3Cpath d='M1 1l6 6 6-6' fill='none' stroke='%2317191F' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat right 18px center}
+.pick select:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.say{margin-top:14px;padding:22px 24px;border-radius:22px 22px 6px 22px;background:var(--paper);font-size:20px;line-height:1.55;min-height:138px}
+.say.hers{background:var(--taxi);border-radius:22px 22px 22px 6px}
+.run{list-style:none;counter-reset:n;margin:40px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+.run li{counter-increment:n;background:#fff;border-radius:20px;padding:20px;color:var(--soft);font-size:16px;line-height:1.45}
+.run li:before{content:counter(n);display:grid;place-items:center;width:34px;height:34px;border-radius:10px 10px 10px 3px;background:var(--ink);color:var(--taxi);font-weight:700;margin-bottom:14px}
+.run b{display:block;color:var(--ink);font-size:18px;margin-bottom:4px}
+.voq{background:var(--taxi)}.voq .lead,.voq .grid p{color:#3B3310}
+.event{margin-top:44px;background:var(--ink);color:#D5D8E0;border-radius:22px;padding:26px 28px}.event b{display:block;color:#fff;font-size:21px;line-height:1.3;margin-bottom:6px}.event a{color:var(--taxi)}
+section{scroll-margin-top:0}
 .get .cols{display:grid;grid-template-columns:1fr 1fr;gap:56px;margin-top:36px}
 .get .lead,.get .note{color:#D5D8E0}
 .get a:not(.b){color:var(--taxi)}
@@ -104,6 +120,7 @@ footer{padding:36px 0 56px;color:var(--soft);font-size:15px}
 .easy:not(.who) thead{display:none}.easy:not(.who) td{display:block;width:auto;padding-right:0}.easy:not(.who) td+td{border:0;padding-top:0;color:var(--soft)}
 .who,.who tbody,.who tr,.who td{display:block}.who thead{display:none}.who tr{border-top:1px solid var(--lilac);padding:16px 0}.who td{border:0;padding:2px 0}.who td:last-child:before{content:"Not found there: ";color:var(--soft)}.who .us td:last-child:before{content:""}
 .grid{gap:26px}
+.all{display:block;order:1}.hero .all p{margin-bottom:16px}.pick,.run{grid-template-columns:1fr}.say{min-height:0}.run li{display:grid;grid-template-columns:34px 1fr;gap:0 16px;padding:16px 18px}.run li:before{grid-row:1/3;margin:0}
 .step{padding:40px 0}
 .step .pair{gap:12px}
 .step .pair img{width:calc(50% - 6px);max-width:228px;border-radius:22px;border-width:4px}
@@ -114,17 +131,18 @@ footer{padding:36px 0 56px;color:var(--soft);font-size:15px}
 </head>
 <body>
 <header><div class="in">
-<nav><img src="pictures/icon.png" alt="">Her New City<a href="#get">Get the app</a></nav>
+<nav><img src="pictures/icon.png" alt="">Her New City<a href="#voqalize">Built with Voqalize</a></nav>
 <div class="hero">
 <div>
-<h1>She speaks Tamil. <em>Her new city doesn't.</em></h1>
-<p>Selvi came to Bengaluru to earn her living. Around her people speak Kannada, English and Hindi, and she has nobody to ask. Her New City gives her two things: the women of her city, and a voice agent of her own. She talks in Tamil, and others get it in their language.</p>
-<div class="go"><a class="b" href="#video">Watch the demo</a><a class="b two" href="#get">Ask for the app</a></div>
+<h1>She speaks her language. <em>Her agent speaks the city's.</em></h1>
+<p>Her New City is an Android app for women who move to a new city in India. An autonomous voice agent works inside it. She says what she needs, and it does the steps: it speaks for her, writes for her, and keeps her work and money in order.</p>
+<div class="go"><a class="b" href="#video">Watch the demo</a><a class="b two" href="#agent">See how the agent works</a></div>
 </div>
 <div class="two">
-<figure><img class="phone" src="pictures/group.jpg" width="600" height="1333" alt="The group of the women in Bengaluru, in Tamil for Selvi: a welcome Farida wrote in Bengali, Selvi's card, and a job Lakshmi knows of"><figcaption>The women of her city</figcaption></figure>
-<figure><img class="phone" src="pictures/late.jpg" width="600" height="1333" alt="Selvi says in Tamil that she will be late. Her agent asks if it should tell Priya madam, and the text below is in English"><figcaption>Her own agent</figcaption></figure>
+<figure><img class="phone" src="pictures/late.jpg" width="600" height="1333" alt="Inside the app: she says that she will be late. Her agent has written the text to Priya madam in Kannada and asks if it should send it"><figcaption>It works inside the app</figcaption></figure>
+<figure><img class="phone" src="pictures/talk.jpg" width="600" height="1333" alt="One phone between two people: the upper half is in Kannada and turned to face the owner, the lower half is in English for her"><figcaption>It speaks for two people</figcaption></figure>
 </div>
+<div class="all"><p><b>11 languages</b> to speak, hear and read. On her side and on the other.</p><ul class="langs"><li lang="hi">हिंदी</li><li lang="ta">தமிழ்</li><li lang="te">తెలుగు</li><li lang="kn">ಕನ್ನಡ</li><li lang="ml">മലയാളം</li><li lang="mr">मराठी</li><li lang="bn">বাংলা</li><li lang="gu">ગુજરાતી</li><li lang="pa">ਪੰਜਾਬੀ</li><li lang="or">ଓଡ଼ିଆ</li><li lang="en">English</li></ul></div>
 <ul class="facts">
 <li><b>47.9%</b>of women in India have moved from where they lived before. For men it is 10.7%.<br><a href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=1833854">Government survey, 2020-21</a></li>
 <li><b>64 lakh</b>women were counted as migrant workers in the 2011 census.<br><a href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=1907685">Labour Ministry, in the Rajya Sabha</a></li>
@@ -134,6 +152,56 @@ footer{padding:36px 0 56px;color:var(--soft);font-size:15px}
 </div></header>
 
 <main>
+<section id="languages"><div class="in">
+<h2>Any of 11 languages, on both sides</h2>
+<p class="lead">She doesn't have to learn the city's language first, and the other person doesn't have to learn hers. Choose two and see the same text from the app.</p>
+<div class="pick">
+<div><label for="hers">She speaks</label><select id="hers"><option value="hi">हिंदी</option><option value="ta">தமிழ்</option><option value="te">తెలుగు</option><option value="kn">ಕನ್ನಡ</option><option value="ml">മലയാളം</option><option value="mr">मराठी</option><option value="bn" selected>বাংলা</option><option value="gu">ગુજરાતી</option><option value="pa">ਪੰਜਾਬੀ</option><option value="or">ଓଡ଼ିଆ</option><option value="en">English</option></select><p class="say hers" id="hers-text" lang="bn">নমস্কার Priya madam, আমি Asha। আজ আমার প্রায় 30 মিনিট দেরি হবে। পৌঁছানোর সময়: সকাল 10:30।</p></div>
+<div><label for="theirs">The other person reads</label><select id="theirs"><option value="hi">हिंदी</option><option value="ta">தமிழ்</option><option value="te">తెలుగు</option><option value="kn" selected>ಕನ್ನಡ</option><option value="ml">മലയാളം</option><option value="mr">मराठी</option><option value="bn">বাংলা</option><option value="gu">ગુજરાતી</option><option value="pa">ਪੰਜਾਬੀ</option><option value="or">ଓଡ଼ିଆ</option><option value="en">English</option></select><p class="say" id="theirs-text" lang="kn">ನಮಸ್ಕಾರ Priya madam, ನಾನು Asha. ಇವತ್ತು ಸುಮಾರು 30 ನಿಮಿಷ ತಡವಾಗುತ್ತದೆ. ನಾನು ಬೆಳಿಗ್ಗೆ 10:30 ಗಂಟೆಗೆ ತಲುಪುತ್ತೇನೆ.</p></div>
+</div>
+<p class="note">These are the app's own words for "I'll be 30 minutes late". Names are made up.</p>
+</div></section>
+
+<section class="also" id="agent"><div class="in">
+<h2>She says it once. The agent does the work.</h2>
+<p class="lead">This is a complete Android product, end to end: the app, the live voice, the agent behind it, and the SMS that arrives on the other phone. The agent is not a chat window. It works inside the app and carries on until the job is done.</p>
+<ol class="run">
+<li><b>She says it</b>"I'll be half an hour late", in her own language.</li>
+<li><b>It looks at her day</b>It finds out who is waiting for her, and when.</li>
+<li><b>It writes</b>Each person gets a text in their own language.</li>
+<li><b>It asks</b>It reads back what it will say, and to whom.</li>
+<li><b>It sends</b>After her yes, the SMS goes out from her own SIM.</li>
+</ol>
+<div class="grid">
+<div><h3>It finds work with her</h3><p>It puts up her card for the women of her city, and writes her introduction to an owner.</p></div>
+<div><h3>It watches her day</h3><p>If a new job falls on a time she already has, it says so and names the next free time.</p></div>
+<div><h3>It stands up for her pay</h3><p>If the money is less than agreed, it works out what is missing and writes a polite text.</p></div>
+</div>
+<p class="big">It does the steps by itself. She makes the decisions: nothing is sent without her yes.</p>
+<p class="note">She can also say several wishes in one sentence. The agent plans them and gives each to a specialist: work, money, the way, messages or the women's group. This is new since 2 January 2027. It passed a spoken call with a computer voice, but no real person has tried it yet.</p>
+</div></section>
+
+<section class="voq" id="voqalize"><div class="in">
+<h2>One Voqalize call. Two people. Two languages.</h2>
+<p class="lead">A voice agent usually talks with one person. Ours stands between two people who can't understand each other, and works for both of them in the same live call.</p>
+<div class="grid">
+<div><h3>It changes sides</h3><p>With every turn it changes its ears, its voice and its face to the other person's language. Nobody hangs up or starts again.</p></div>
+<div><h3>It notices what was forgotten</h3><p>Pay, time, days off, first day. If nobody talked about one of them, it says so before they finish and offers to ask.</p></div>
+<div><h3>It takes a yes from both</h3><p>It reads the terms to each person in their language. "Yes, but 6,000" is not a yes, so they talk on.</p></div>
+<div><h3>It works the screen as it speaks</h3><p>Cards fill in, pages open and texts wait for an answer, all during the call.</p></div>
+<div><h3>A touch is an answer too</h3><p>A yes she taps and a yes she says are the same to the agent. She can change between them at any time.</p></div>
+<div><h3>It knows what she shared</h3><p>A message or a photo becomes part of the same call. She hears what it says, and answers by talking.</p></div>
+</div>
+<p class="event"><b>Made for Developers Assemble, the buildathon by Voqalize.</b> Voqalize carries the live call: it hears her, knows when she has finished, speaks, and moves the agent's face. The Android app, the agent's decisions and its rules are our own work. <a href="#how">See how it is built</a></p>
+</div></section>
+
+<section id="video"><div class="in">
+<h2>See it work</h2>
+<p class="lead">90 seconds. Selvi comes from Tamil Nadu to Bengaluru, with no work, no friends and no Kannada. The women of her new city know of work, and her phone speaks for her.</p>
+<video controls playsinline preload="metadata" poster="pictures/poster.jpg" src="demo.mp4"></video>
+<p class="note">This film is drawn, with English captions. It is not a recording of the app: pictures of the real app are below. All the people are made up, and their voices are computer voices.</p>
+</div></section>
+
 <section class="why" id="why"><div class="in">
 <h2>Why we build this</h2>
 <p class="lead">It began with a woman in my family who works in several homes. Then we read the records. The same things come back: the language shuts her out, work comes through people she doesn't know yet, and what was promised is hard to prove.</p>
@@ -148,7 +216,7 @@ footer{padding:36px 0 56px;color:var(--soft);font-size:15px}
 <p class="note">We found no official count of women who can't speak the language of the city they live in. These records show how many move and work, not how many are alone or cheated.</p>
 </div></section>
 
-<section><div class="in">
+<section class="also"><div class="in">
 <h2>How it gets easier for her</h2>
 <table class="easy"><thead><tr><th>Her problem</th><th>With the app</th></tr></thead><tbody>
 <tr><td>She knows nobody.</td><td>A group chat with the women of her city. Everyone writes in her own language, and she reads it in hers.</td></tr>
@@ -162,21 +230,15 @@ footer{padding:36px 0 56px;color:var(--soft);font-size:15px}
 </tbody></table>
 </div></section>
 
-<section id="video" class="also"><div class="in">
-<h2>See it work</h2>
-<p class="lead">90 seconds. Selvi comes from Tamil Nadu to Bengaluru, with no work, no friends and no Kannada. The women of her new city know of work, and her phone speaks for her.</p>
-<video controls playsinline preload="metadata" poster="pictures/poster.jpg" src="demo.mp4"></video>
-<p class="note">This film is drawn, with English captions. It is not a recording of the app: pictures of the real app are below. All the people are made up, and their voices are computer voices.</p>
-</div></section>
-
 <section><div class="in">
 <h2>Selvi's first weeks in Bengaluru</h2>
-<p class="note">On a test phone, in Tamil as Selvi sees it. The first page is shown as it will be in the next version: in version 1.3.0, Talk together still stands at the top. Everyone here is made up. The first picture and the talk between two are from real calls with the voice agent, with computer voices.</p>
+<p class="lead">Selvi is one example. She speaks Tamil, and around her people speak Kannada, English and Hindi. It works the same way for a woman from Bihar in Chennai, or from Odisha in Mumbai.</p>
+<p class="note">These pictures are from a test phone. Her side is set to English here so that you can read it. Selvi sees all of it in Tamil, and every woman in her own language. They show the next version. In version 1.3.0 some pages look different, and Talk together still stands at the top of the first page. Everyone here is made up. The first picture and the talk between two are from real calls with the voice agent, with computer voices.</p>
 <div class="step">
 <div><h3>Her own agent</h3>
-<p>"I'll be half an hour late." She says it in Tamil. The agent writes it in English, reads it back to her, and waits for her yes.</p>
+<p>"I'll be half an hour late." She says it in Tamil. The agent writes it in Kannada, reads it back to her, and waits for her yes.</p>
 <ul><li>She can talk about her day, her work and her money</li><li>It asks until it knows who, when and how much</li><li>Late and leave also work by touch, without internet</li></ul></div>
-<div class="pair"><img class="phone" loading="lazy" src="pictures/late.jpg" width="600" height="1333" alt="The agent asks Selvi in Tamil if it should tell Priya madam. The text is ready in English"><img class="phone" loading="lazy" src="pictures/home.jpg" width="600" height="1333" alt="Her first page: her agent asks what it can do for her, below it the women of Bengaluru, then large buttons for late, leave, going home and talking together"></div>
+<div class="pair"><img class="phone" loading="lazy" src="pictures/late.jpg" width="600" height="1333" alt="The agent asks Selvi if it should tell Priya madam. The text is ready in Kannada"><img class="phone" loading="lazy" src="pictures/home.jpg" width="600" height="1333" alt="Her first page: her agent asks what it can do for her, below it the women of Bengaluru, then large buttons for late, leave, going home and talking together"></div>
 </div>
 <div class="step">
 <div><h3>The women of her city</h3>
@@ -187,32 +249,32 @@ footer{padding:36px 0 56px;color:var(--soft);font-size:15px}
 <div class="step">
 <div><h3>Meet an owner</h3>
 <p>Lakshmi knows someone who needs a cook. Only Selvi gets the name and number.</p>
-<ul><li>Her introduction goes in English, by normal SMS, after her yes</li><li>The owner needs no app and no internet</li><li>If she already works at that time, she is told before she says yes</li></ul></div>
+<ul><li>Her introduction goes in Kannada, by normal SMS, after her yes</li><li>The owner needs no app and no internet</li><li>If she already works at that time, she is told before she says yes</li></ul></div>
 <div class="pair"><img class="phone" loading="lazy" src="pictures/intro.jpg" width="600" height="1333" alt="Her introduction to Priya madam, waiting for her yes"><img class="phone" loading="lazy" src="pictures/clash.jpg" width="600" height="1333" alt="Another job at a time she already has, and when she is free"></div>
 </div>
 <div class="step">
 <div><h3>When they meet: talk together</h3>
-<p>Selvi speaks Tamil, the owner speaks English. The phone lies between them and speaks for both.</p>
+<p>Selvi speaks Tamil, the owner speaks Kannada. The phone lies between them and speaks for both.</p>
 <ul><li>The coloured half shows whose turn it is</li><li>Before a job is settled, it says what was forgotten</li><li>The other person needs no app and no account</li></ul></div>
-<div class="pair"><img class="phone" loading="lazy" src="pictures/talk.jpg" width="600" height="1333" alt="The talk on one phone: in English for the owner, turned to face her, and in Tamil for Selvi"><img class="phone" loading="lazy" src="pictures/forgot.jpg" width="600" height="1333" alt="The phone tells Selvi that days off and the first day were not talked about, and asks if it should ask"></div>
+<div class="pair"><img class="phone" loading="lazy" src="pictures/talk.jpg" width="600" height="1333" alt="The talk on one phone: in Kannada for the owner, turned to face her, and in English for Selvi"><img class="phone" loading="lazy" src="pictures/forgot.jpg" width="600" height="1333" alt="The phone tells Selvi that days off were not talked about, and asks if it should ask"></div>
 </div>
 <div class="step">
 <div><h3>Now it is written down</h3>
-<p>The phone reads the terms to the owner in English and to Selvi in Tamil. "Yes, but 6,000" is not a yes: then they talk on.</p>
+<p>The phone reads the terms to the owner in Kannada and to Selvi in Tamil. "Yes, but 6,000" is not a yes: then they talk on.</p>
 <ul><li>The owner gets the same terms by normal SMS</li><li>The job becomes a place in her day, with time, days off and pay</li><li>It is a record of what both said, not a legal contract</li></ul></div>
-<div class="pair"><img class="phone" loading="lazy" src="pictures/agreed.jpg" width="600" height="1333" alt="Both said yes: pay, time, day off and first day, each in Tamil and in English"><img class="phone" loading="lazy" src="pictures/copy.jpg" width="600" height="1333" alt="The copy for the owner in English, waiting for Selvi's yes"></div>
+<div class="pair"><img class="phone" loading="lazy" src="pictures/agreed.jpg" width="600" height="1333" alt="Both said yes: pay, time, day off and first day, each in English and in Kannada"><img class="phone" loading="lazy" src="pictures/copy.jpg" width="600" height="1333" alt="The copy for the owner in Kannada, waiting for Selvi's yes"></div>
 </div>
 <div class="step">
 <div><h3>When it is not kept</h3>
 <p>She got 4,200 instead of 5,000. She touches "I got less", or says it.</p>
-<ul><li>It quotes what was agreed, and when</li><li>It works out that 800 rupees are still to come</li><li>The text is polite, in English, and goes only after her yes</li></ul></div>
-<div class="pair"><img class="phone" loading="lazy" src="pictures/less.jpg" width="600" height="1333" alt="The saved agreement. Next to the pay stands the button I got less"><img class="phone" loading="lazy" src="pictures/polite.jpg" width="600" height="1333" alt="The polite text in English about the missing 800 rupees, before she sends it"></div>
+<ul><li>It quotes what was agreed, and when</li><li>It works out that 800 rupees are still to come</li><li>The text is polite, in Kannada, and goes only after her yes</li></ul></div>
+<div class="pair"><img class="phone" loading="lazy" src="pictures/less.jpg" width="600" height="1333" alt="The saved agreement. Next to the pay stands the button I got less"><img class="phone" loading="lazy" src="pictures/polite.jpg" width="600" height="1333" alt="The polite text in Kannada about the missing 800 rupees, before she sends it"></div>
 </div>
 <div class="step">
 <div><h3>On the way</h3>
 <p>In Bengaluru the driver gets it in Kannada, in large letters, and the phone can say it aloud.</p>
 <ul><li>"Where am I?" is answered in Tamil</li><li>On the way to work or home, one touch tells the people who wait</li><li>It tells her when to leave</li></ul></div>
-<div class="pair"><img class="phone" loading="lazy" src="pictures/driver.jpg" width="600" height="1333" alt="For the driver in Kannada: please take me to Indiranagar. Below, where she is now, in Tamil"><img class="phone" loading="lazy" src="pictures/way.jpg" width="600" height="1333" alt="On the way to Priya madam, about 9 minutes left"></div>
+<div class="pair"><img class="phone" loading="lazy" src="pictures/driver.jpg" width="600" height="1333" alt="For the driver in Kannada: please take me to Indiranagar. Below, where she is now"><img class="phone" loading="lazy" src="pictures/way.jpg" width="600" height="1333" alt="On the way to Priya madam, about 9 minutes left"></div>
 </div>
 </div></section>
 
@@ -220,8 +282,8 @@ footer{padding:36px 0 56px;color:var(--soft);font-size:15px}
 <h2>New in 1.3.0: eyes and hands</h2>
 <div class="step">
 <div><p style="margin:0">"Can you come at 8 tomorrow?" She shares the message, and the phone does the rest up to her yes.</p>
-<ul><li>A message: Revathi madam already has 8:00, so "9:45" is ready as the answer</li><li>A photo of an English notice: no power tomorrow, from 10 to 5</li><li>Remind me, call the number, or show the driver the place</li></ul></div>
-<div class="pair"><img class="phone" loading="lazy" src="pictures/message.jpg" width="600" height="1333" alt="An English message, read to her in Tamil: can you come at eight tomorrow. Below, that the time is taken and when she is free"><img class="phone" loading="lazy" src="pictures/notice.jpg" width="600" height="1333" alt="A photo of an English notice, and in Tamil what it says: the power will be off tomorrow"></div>
+<ul><li>A message: Revathi madam already has 8:00, so "9:45" is ready as the answer</li><li>A photo of a Kannada notice: no power tomorrow, from 10 to 5</li><li>Remind me, call the number, or show the driver the place</li></ul></div>
+<div class="pair"><img class="phone" loading="lazy" src="pictures/message.jpg" width="600" height="1333" alt="A Kannada message, read to her in English: can you come at eight tomorrow. Below, that the time is taken and when she is free"><img class="phone" loading="lazy" src="pictures/notice.jpg" width="600" height="1333" alt="A photo of a Kannada notice, and in English what it says: the power will be off tomorrow"></div>
 </div>
 <div class="grid">
 <div><h3>It reads for her</h3><p>A message shared from WhatsApp, or a photo of a notice, a bill or a bus board, is read aloud in her language.</p></div>
@@ -258,7 +320,6 @@ footer{padding:36px 0 56px;color:var(--soft);font-size:15px}
 <div><h3>Help is one touch away</h3><p>112 and the women's helpline 181 are on her own page.</p></div>
 <div><h3>Her day stays on her phone</h3><p>Places, money and texts are saved there, not on a server of ours. No employer sets it up or sees it.</p></div>
 </div>
-<ul class="langs"><li lang="ta">தமிழ்</li><li lang="hi">हिंदी</li><li>English</li><li lang="te">తెలుగు</li><li lang="kn">ಕನ್ನಡ</li><li lang="ml">മലയാളം</li><li lang="mr">मराठी</li><li lang="bn">বাংলা</li><li lang="gu">ગુજરાતી</li><li lang="pa">ਪੰਜਾਬੀ</li><li lang="or">ଓଡ଼ିଆ</li></ul>
 </div></section>
 
 <section class="also" id="how"><div class="in">
@@ -283,7 +344,6 @@ footer{padding:36px 0 56px;color:var(--soft);font-size:15px}
 
 <section><div class="in">
 <h2 style="margin-bottom:24px">Good to know</h2>
-<details><summary>How does Voqalize make this work?</summary><div><p>Voqalize carries the live call: it hears her, knows when she has finished, and speaks in her language. It also moves the helper's face.</p><p>Our own helper decides what happens. In a talk between two people it changes its ears, its voice and its face with whose turn it is, notices what was forgotten, and takes a yes from each. "I'll be late" writes to the people who wait. It keeps asking until it knows who, when and how much, and waits for a clear yes.</p><p>A message or a photo she has just shared becomes part of the same call: she says who sent it, hears what is in the way that day, and answers by saying yes.</p></div></details>
 <details><summary>What is not proven yet?</summary><div><p>No woman in this situation has used it in daily life yet. It was tested with computer voices on test phones, and an earlier version with a few calls on a real one. No native speaker has checked the words in every language. Answering on WhatsApp was tested with a stand-in app, not with the real one.</p><p>The voice helper is on a free plan: it talks with one person at a time, and the group starts empty again when it restarts.</p><p><strong>Nobody checks who joins the group.</strong> Before real use, an NGO or a women's group must run it. While the group is offline or empty, the app shows examples, marked as examples.</p><p>Translation can be wrong. An agreement here is a record of what both said, not a legal contract. For health, police or legal matters, please also ask a person you trust.</p></div></details>
 <details><summary>What leaves the phone?</summary><div><p>In a call, her voice goes to Voqalize. Her words, group messages and owners' replies go to Google Gemini to be sorted and translated, with the names, times and amounts that are needed.</p><p>In a talk between two people, what both say goes the same way.</p><p>A photo or a message she shares goes through our helper to Google Gemini as it is, with any number on it. She is told so before her first photo, and asked not to photograph bank cards, Aadhaar or passwords. Our helper does not keep it.</p><p>When she asks "Where am I?" or the way, the map service Mappls gets her position or the name of the place, never her name.</p><p>The group sees her name, home state, city and work. An owner that one woman shares with another passes through our helper with name and number, and only when she says the owner agreed. Her own number and where she is are never sent to the helper. This page has no ads and no tracking.</p></div></details>
 <details><summary>What comes next?</summary><div><p>A partner who checks who joins. Ready questions for the doctor, the landlord and the bank. A number to call, for women without a smartphone.</p></div></details>
@@ -292,6 +352,8 @@ footer{padding:36px 0 56px;color:var(--soft);font-size:15px}
 </main>
 <footer><div class="in">Made by <a href="https://github.com/harishv27">Harish</a> for the Developers Assemble buildathon by Voqalize, January 2027.</div></footer>
 <script>
+const TEXT = {"hi": "नमस्ते Priya madam, मैं Asha। आज करीब 30 मिनट देर होगी। मेरे पहुँचने का समय: सुबह 10:30।", "ta": "வணக்கம் Priya madam, நான் Asha. இன்று சுமார் 30 நிமிடம் தாமதமாகும். காலை 10:30 மணிக்கு வந்துவிடுவேன்.", "te": "నమస్తే Priya madam, నేను Asha. ఈరోజు సుమారు 30 నిమిషాలు లేట్ అవుతుంది. నేను ఉదయం 10:30 గంటలకు చేరుకుంటాను.", "kn": "ನಮಸ್ಕಾರ Priya madam, ನಾನು Asha. ಇವತ್ತು ಸುಮಾರು 30 ನಿಮಿಷ ತಡವಾಗುತ್ತದೆ. ನಾನು ಬೆಳಿಗ್ಗೆ 10:30 ಗಂಟೆಗೆ ತಲುಪುತ್ತೇನೆ.", "ml": "നമസ്കാരം Priya madam, ഞാൻ Asha ആണ്. ഇന്ന് എത്തുമ്പോൾ ഒരു 30 മിനിറ്റ് വൈകും. രാവിലെ 10:30-ക്ക് എത്തും.", "mr": "नमस्ते Priya madam, मी Asha. आज मला सुमारे 30 मिनिटे उशीर होईल. मी सकाळी 10:30 वाजेपर्यंत पोहोचेन.", "bn": "নমস্কার Priya madam, আমি Asha। আজ আমার প্রায় 30 মিনিট দেরি হবে। পৌঁছানোর সময়: সকাল 10:30।", "gu": "નમસ્તે Priya madam, હું Asha. આજે મને આશરે 30 મિનિટ મોડું થશે. હું સવારે 10:30 વાગે પહોંચીશ.", "pa": "ਸਤਿ ਸ਼੍ਰੀ ਅਕਾਲ Priya madam, ਮੈਂ Asha। ਅੱਜ ਲਗਭਗ 30 ਮਿੰਟ ਦੇਰੀ ਹੋਵੇਗੀ। ਮੇਰੇ ਪਹੁੰਚਣ ਦਾ ਸਮਾਂ: ਸਵੇਰੇ 10:30।", "or": "ନମସ୍କାର Priya madam, ମୁଁ Asha। ଆଜି ପ୍ରାୟ 30 ମିନିଟ୍ ଲେଟ୍ ହେବ। ମୁଁ ସକାଳ 10:30 ସୁଦ୍ଧା ପହଞ୍ଚିବି।", "en": "Hello Priya madam, this is Asha. I will be about 30 minutes late today. I will reach by 10:30 am."};
+for (const id of ["hers", "theirs"]) { const s = document.getElementById(id), p = document.getElementById(id + "-text"), show = () => { p.textContent = TEXT[s.value]; p.lang = s.value; }; s.onchange = show; show(); }
 const says = t => document.getElementById("voice").textContent = t;
 const off = "The group and the voice helper are offline right now, so Talk together works only in the video for the moment. The app shows example messages, and late, leave, going home and the salary book work by touch.";
 fetch("voice.json", {cache: "no-store"}).then(r => r.json()).then(v => says(v.server ? "The group and the voice helper are switched on. The helper talks with one person at a time, so try again in a minute if it is busy." : off)).catch(() => says(off));

@@ -82,12 +82,6 @@ blockquote{margin:44px 0 0;padding:0 0 0 22px;border-left:4px solid var(--taxi);
 .all{grid-column:1/-1;display:flex;align-items:center;gap:20px 36px;border-top:1px solid #3A3E49;padding-top:28px}
 .hero .all p{margin:0;flex:0 0 250px;font-size:17px;line-height:1.4}.all b{display:block;color:#fff;font-size:30px;line-height:1.15;letter-spacing:-.02em;margin-bottom:4px}
 .all .langs{margin:0}.all .langs li{background:#2A2D36;color:#fff}
-.pick{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:36px}
-.pick label{display:block;font-weight:600;margin-bottom:8px}
-.pick select{font-family:inherit;font-size:18px;font-weight:600;color:var(--ink);width:100%;min-height:52px;padding:0 44px 0 16px;border:2px solid var(--ink);border-radius:14px;appearance:none;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9'%3E%3Cpath d='M1 1l6 6 6-6' fill='none' stroke='%2317191F' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat right 18px center}
-.pick select:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
-.say{margin-top:14px;padding:22px 24px;border-radius:22px 22px 6px 22px;background:var(--paper);font-size:20px;line-height:1.55;min-height:138px}
-.say.hers{background:var(--taxi);border-radius:22px 22px 22px 6px}
 .run{list-style:none;counter-reset:n;margin:40px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
 .run li{counter-increment:n;background:#fff;border-radius:20px;padding:20px;color:var(--soft);font-size:16px;line-height:1.45}
 .run li:before{content:counter(n);display:grid;place-items:center;width:34px;height:34px;border-radius:10px 10px 10px 3px;background:var(--ink);color:var(--taxi);font-weight:700;margin-bottom:14px}
@@ -120,7 +114,7 @@ footer{padding:36px 0 56px;color:var(--soft);font-size:15px}
 .easy:not(.who) thead{display:none}.easy:not(.who) td{display:block;width:auto;padding-right:0}.easy:not(.who) td+td{border:0;padding-top:0;color:var(--soft)}
 .who,.who tbody,.who tr,.who td{display:block}.who thead{display:none}.who tr{border-top:1px solid var(--lilac);padding:16px 0}.who td{border:0;padding:2px 0}.who td:last-child:before{content:"Not found there: ";color:var(--soft)}.who .us td:last-child:before{content:""}
 .grid{gap:26px}
-.all{display:block;order:1}.hero .all p{margin-bottom:16px}.pick,.run{grid-template-columns:1fr}.say{min-height:0}.run li{display:grid;grid-template-columns:34px 1fr;gap:0 16px;padding:16px 18px}.run li:before{grid-row:1/3;margin:0}
+.all{display:block;order:1}.hero .all p{margin-bottom:16px}.run{grid-template-columns:1fr}.run li{display:grid;grid-template-columns:34px 1fr;gap:0 16px;padding:16px 18px}.run li:before{grid-row:1/3;margin:0}
 .step{padding:40px 0}
 .step .pair{gap:12px}
 .step .pair img{width:calc(50% - 6px);max-width:228px;border-radius:22px;border-width:4px}
@@ -136,7 +130,7 @@ footer{padding:36px 0 56px;color:var(--soft);font-size:15px}
 <div>
 <h1>She speaks her language. <em>Her agent speaks the city's.</em></h1>
 <p>Her New City is an Android app for women who move to a new city in India. An autonomous voice agent works inside it. She says what she needs, and it does the steps: it speaks for her, writes for her, and keeps her work and money in order.</p>
-<div class="go"><a class="b" href="#video">Watch the demo</a><a class="b two" href="#agent">See how the agent works</a></div>
+<div class="go"><a class="b" href="#video">See it work</a><a class="b two" href="#get">Ask for the app</a></div>
 </div>
 <div class="two">
 <figure><img class="phone" src="pictures/late.jpg" width="600" height="1333" alt="Inside the app: she says that she will be late. Her agent has written the text to Priya madam in Kannada and asks if it should send it"><figcaption>It works inside the app</figcaption></figure>
@@ -152,16 +146,6 @@ footer{padding:36px 0 56px;color:var(--soft);font-size:15px}
 </div></header>
 
 <main>
-<section id="languages"><div class="in">
-<h2>Any of 11 languages, on both sides</h2>
-<p class="lead">She doesn't have to learn the city's language first, and the other person doesn't have to learn hers. Choose two and see the same text from the app.</p>
-<div class="pick">
-<div><label for="hers">She speaks</label><select id="hers"><option value="hi">हिंदी</option><option value="ta">தமிழ்</option><option value="te">తెలుగు</option><option value="kn">ಕನ್ನಡ</option><option value="ml">മലയാളം</option><option value="mr">मराठी</option><option value="bn" selected>বাংলা</option><option value="gu">ગુજરાતી</option><option value="pa">ਪੰਜਾਬੀ</option><option value="or">ଓଡ଼ିଆ</option><option value="en">English</option></select><p class="say hers" id="hers-text" lang="bn">নমস্কার Priya madam, আমি Asha। আজ আমার প্রায় 30 মিনিট দেরি হবে। পৌঁছানোর সময়: সকাল 10:30।</p></div>
-<div><label for="theirs">The other person reads</label><select id="theirs"><option value="hi">हिंदी</option><option value="ta">தமிழ்</option><option value="te">తెలుగు</option><option value="kn" selected>ಕನ್ನಡ</option><option value="ml">മലയാളം</option><option value="mr">मराठी</option><option value="bn">বাংলা</option><option value="gu">ગુજરાતી</option><option value="pa">ਪੰਜਾਬੀ</option><option value="or">ଓଡ଼ିଆ</option><option value="en">English</option></select><p class="say" id="theirs-text" lang="kn">ನಮಸ್ಕಾರ Priya madam, ನಾನು Asha. ಇವತ್ತು ಸುಮಾರು 30 ನಿಮಿಷ ತಡವಾಗುತ್ತದೆ. ನಾನು ಬೆಳಿಗ್ಗೆ 10:30 ಗಂಟೆಗೆ ತಲುಪುತ್ತೇನೆ.</p></div>
-</div>
-<p class="note">These are the app's own words for "I'll be 30 minutes late". Names are made up.</p>
-</div></section>
-
 <section class="also" id="agent"><div class="in">
 <h2>She says it once. The agent does the work.</h2>
 <p class="lead">This is a complete Android product, end to end: the app, the live voice, the agent behind it, and the SMS that arrives on the other phone. The agent is not a chat window. It works inside the app and carries on until the job is done.</p>
@@ -352,8 +336,6 @@ footer{padding:36px 0 56px;color:var(--soft);font-size:15px}
 </main>
 <footer><div class="in">Made by <a href="https://github.com/harishv27">Harish</a> for the Developers Assemble buildathon by Voqalize, January 2027.</div></footer>
 <script>
-const TEXT = {"hi": "नमस्ते Priya madam, मैं Asha। आज करीब 30 मिनट देर होगी। मेरे पहुँचने का समय: सुबह 10:30।", "ta": "வணக்கம் Priya madam, நான் Asha. இன்று சுமார் 30 நிமிடம் தாமதமாகும். காலை 10:30 மணிக்கு வந்துவிடுவேன்.", "te": "నమస్తే Priya madam, నేను Asha. ఈరోజు సుమారు 30 నిమిషాలు లేట్ అవుతుంది. నేను ఉదయం 10:30 గంటలకు చేరుకుంటాను.", "kn": "ನಮಸ್ಕಾರ Priya madam, ನಾನು Asha. ಇವತ್ತು ಸುಮಾರು 30 ನಿಮಿಷ ತಡವಾಗುತ್ತದೆ. ನಾನು ಬೆಳಿಗ್ಗೆ 10:30 ಗಂಟೆಗೆ ತಲುಪುತ್ತೇನೆ.", "ml": "നമസ്കാരം Priya madam, ഞാൻ Asha ആണ്. ഇന്ന് എത്തുമ്പോൾ ഒരു 30 മിനിറ്റ് വൈകും. രാവിലെ 10:30-ക്ക് എത്തും.", "mr": "नमस्ते Priya madam, मी Asha. आज मला सुमारे 30 मिनिटे उशीर होईल. मी सकाळी 10:30 वाजेपर्यंत पोहोचेन.", "bn": "নমস্কার Priya madam, আমি Asha। আজ আমার প্রায় 30 মিনিট দেরি হবে। পৌঁছানোর সময়: সকাল 10:30।", "gu": "નમસ્તે Priya madam, હું Asha. આજે મને આશરે 30 મિનિટ મોડું થશે. હું સવારે 10:30 વાગે પહોંચીશ.", "pa": "ਸਤਿ ਸ਼੍ਰੀ ਅਕਾਲ Priya madam, ਮੈਂ Asha। ਅੱਜ ਲਗਭਗ 30 ਮਿੰਟ ਦੇਰੀ ਹੋਵੇਗੀ। ਮੇਰੇ ਪਹੁੰਚਣ ਦਾ ਸਮਾਂ: ਸਵੇਰੇ 10:30।", "or": "ନମସ୍କାର Priya madam, ମୁଁ Asha। ଆଜି ପ୍ରାୟ 30 ମିନିଟ୍ ଲେଟ୍ ହେବ। ମୁଁ ସକାଳ 10:30 ସୁଦ୍ଧା ପହଞ୍ଚିବି।", "en": "Hello Priya madam, this is Asha. I will be about 30 minutes late today. I will reach by 10:30 am."};
-for (const id of ["hers", "theirs"]) { const s = document.getElementById(id), p = document.getElementById(id + "-text"), show = () => { p.textContent = TEXT[s.value]; p.lang = s.value; }; s.onchange = show; show(); }
 const says = t => document.getElementById("voice").textContent = t;
 const off = "The group and the voice helper are offline right now, so Talk together works only in the video for the moment. The app shows example messages, and late, leave, going home and the salary book work by touch.";
 fetch("voice.json", {cache: "no-store"}).then(r => r.json()).then(v => says(v.server ? "The group and the voice helper are switched on. The helper talks with one person at a time, so try again in a minute if it is busy." : off)).catch(() => says(off));

@@ -2,12 +2,12 @@
 
 **[Website, demo video and download](https://harishv27.github.io/her-new-city/)**
 
-An Android app for women who move to a new city or state in India and don't know the language there. Her phone speaks for both
-people, says what was forgotten, and takes a yes from each. The other person gets a copy by normal SMS and needs no app.
+An Android app for women who move to a new city or state in India and don't know the language there. She gets the women
+of her city to ask, and a voice agent of her own. When she meets an owner, it speaks for both, says what was forgotten, and takes a yes from each. The other person gets a copy by normal SMS and needs no app.
 If less is paid than agreed, it writes a polite text, and she decides if it goes.
 It also reads shared messages and photos of notices or bills aloud, and has the answer ready for SMS or WhatsApp.
 
-[![One phone between two people, and the terms both said yes to](pictures/share.jpg)](https://harishv27.github.io/her-new-city/)
+[![The women of her city, and her own agent](pictures/share.jpg)](https://harishv27.github.io/her-new-city/)
 
 - **Voice agent:** [Voqalize](https://voqalize.com)
 - **Sorting and translation:** Google Gemini

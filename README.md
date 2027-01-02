@@ -1,6 +1,6 @@
 # Her New City
 
-**[Website, demo video and download](https://harishv27.github.io/her-new-city/)**
+**[Website and demo video](https://harishv27.github.io/her-new-city/)**
 
 An Android app for women who move to a new city or state in India and don't know the language there. She gets the women
 of her city to ask, and a voice agent of her own. When she meets an owner, it speaks for both, says what was forgotten, and takes a yes from each. The other person gets a copy by normal SMS and needs no app.
@@ -16,7 +16,7 @@ It also reads shared messages and photos of notices or bills aloud, and has the 
 - **Languages:** Tamil, Hindi, English, Telugu, Kannada, Malayalam, Marathi, Bengali, Gujarati, Punjabi, Odia
 
 The records and reports behind it are on the website under "Why we build this". What isn't proven yet is under "Good to know".
-This repository holds the website and the app's releases. The app sends real SMS from your SIM, so try it with your own number.
+This repository holds the website. There is no public download: to try the app, write to harishvelayutham.in@gmail.com. The app sends real SMS from your SIM, so try it with your own number.
 Until version 0.9.1 it was called Tell Them I'm Coming.
 
 Made for the Developers Assemble buildathon by Voqalize, January 2027.

@@ -5,6 +5,7 @@
 An Android app for women who move to a new city or state in India and don't know the language there. Her phone speaks for both
 people, says what was forgotten, and takes a yes from each. The other person gets a copy by normal SMS and needs no app.
 If less is paid than agreed, it writes a polite text, and she decides if it goes.
+It also reads shared messages and photos of notices or bills aloud, and has the answer ready for SMS or WhatsApp.
 
 [![One phone between two people, and the terms both said yes to](pictures/share.jpg)](https://harishv27.github.io/her-new-city/)
 
@@ -18,4 +19,4 @@ The records and reports behind it are on the website under "Why we build this". 
 This repository holds the website and the app's releases. The app sends real SMS from your SIM, so try it with your own number.
 Until version 0.9.1 it was called Tell Them I'm Coming.
 
-Made for the Developers Assemble buildathon by Voqalize, December 2026.
+Made for the Developers Assemble buildathon by Voqalize, January 2027.

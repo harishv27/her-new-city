@@ -162,7 +162,7 @@ footer{padding:36px 0 56px;color:var(--soft);font-size:15px}
 <h2>See it work</h2>
 <p class="lead">2 minutes 14 seconds. Meena and an owner agree on a job in two languages. Later the money is less.</p>
 <video controls playsinline preload="metadata" poster="pictures/poster.jpg" src="demo.mp4"></video>
-<p class="note">This is the real app on a test phone, with English captions. All the people are made up. Their voices are computer voices, and the helper's face is an AI character.</p>
+<p class="note">This is version 1.1.0 on a test phone, with English captions. The app has been black and yellow since 1.2.0. All the people are made up. Their voices are computer voices, and the helper's face is an AI character.</p>
 </div></section>
 
 <section><div class="in">
@@ -205,6 +205,19 @@ footer{padding:36px 0 56px;color:var(--soft);font-size:15px}
 </div>
 </div></section>
 
+<section><div class="in">
+<h2>New in 1.3.0: eyes and hands</h2>
+<p class="lead">"Can you come at 8 tomorrow?" She shares the message, and the phone does the rest up to her yes.</p>
+<div class="grid">
+<div><h3>It reads for her</h3><p>A message shared from WhatsApp, or a photo of a notice, a bill or a bus board, is read aloud in her language.</p></div>
+<div><h3>It checks her day</h3><p>"You already have Sharma sir at 8. You are free at 9:45." The answer is ready in the owner's language.</p></div>
+<div><h3>It waits for her yes</h3><p>A text goes by SMS. For WhatsApp, the chat opens with the words ready, and she presses send there herself.</p></div>
+<div><h3>The next step is there</h3><p>Remind me, call the number on the paper, or show the driver the place. A message that wants an OTP or money in advance gets a warning.</p></div>
+<div><h3>The way there</h3><p>"Where am I?" in her own words, and her place in large letters in the driver's language.</p></div>
+<div><h3>She holds the switches</h3><p>One page shows what the app sees and does: voice, photos, WhatsApp, SMS, place. Each can be turned off.</p></div>
+</div>
+</div></section>
+
 <section class="also"><div class="in">
 <h2>Doesn't this exist already?</h2>
 <p class="lead">We searched the web and app stores on 29 and 30 December 2026 and read about the closest ones. Good parts exist.</p>
@@ -241,27 +254,27 @@ footer{padding:36px 0 56px;color:var(--soft);font-size:15px}
 
 <section class="get" id="get"><div class="in">
 <h2>Try it on your phone</h2>
-<p class="lead">Android 8 or newer. Version 1.1.0, 26 MB, free.</p>
+<p class="lead">Android 8 or newer. Version 1.3.0, 26 MB, free.</p>
 <div class="go"><a class="b" href="https://github.com/harishv27/her-new-city/releases/latest/download/her-new-city.apk">Download the APK</a></div>
 <p id="voice" role="status">Checking if the group and the voice helper are online…</p>
 <div class="cols">
 <div><h3>Install</h3><ol><li>Open the downloaded file on your phone.</li><li>Android asks to allow installing from your browser. Allow it, then install. It may warn you, because the app isn't from the Play Store.</li><li>Choose a language and answer five short questions.</li><li>To try the texts, add a place with <strong>your own or a friend's number</strong>. It sends real SMS from your SIM, and your operator may charge for them. Messages marked "Example" send nothing.</li></ol></div>
-<div><h3>What it asks for</h3><ol><li><strong>Microphone</strong>, while you talk.</li><li><strong>SMS</strong>, to send the texts you say yes to.</li><li><strong>Location</strong>, for one trip that you start.</li><li><strong>Notifications</strong>, for reminders.</li></ol>
-<p class="note">Google blocks downloaded apps in India that ask to receive SMS, to stop fraud. So in this download an owner's answer comes to your normal SMS app. The version in the video shows it in the chat.</p></div>
+<div><h3>What it asks for</h3><ol><li><strong>Microphone</strong>, while you talk.</li><li><strong>SMS</strong>, to send the texts you say yes to.</li><li><strong>Location</strong>, for a trip you start, and when you ask "Where am I?" or how to get there.</li><li><strong>Notifications</strong>, for reminders.</li></ol>
+<p class="note">Google blocks downloaded apps in India that ask to receive SMS, to stop fraud. So in this download an owner's answer comes to your normal SMS app. The version in the video shows it in the chat. Photos need no permission: your phone's own camera app takes them.</p></div>
 </div>
-<p class="note">SHA-256 of the file: <code>ca99f0945a57fb099419737fbf2b1d1c209ebc90d1fba226e736ed3ceab92147</code></p>
+<p class="note">SHA-256 of the file: <code>d967f52c1e5218003a6e4618c59a3217257a56cc1a5d14d51f93fe8c5f5e978f</code></p>
 </div></section>
 
 <section><div class="in">
 <h2 style="margin-bottom:24px">Good to know</h2>
-<details><summary>How does Voqalize make this work?</summary><div><p>Voqalize carries the live call: it hears her, knows when she has finished, and speaks in her language. It also moves the helper's face.</p><p>Our own helper decides what happens. In a talk between two people it changes its ears, its voice and its face with whose turn it is, notices what was forgotten, and takes a yes from each. "I'll be late" writes to the people who wait. It keeps asking until it knows who, when and how much, and waits for a clear yes.</p></div></details>
-<details><summary>What is not proven yet?</summary><div><p>No woman in this situation has used it in daily life yet. It was tested with computer voices on test phones, and an earlier version with a few calls on a real one. No native speaker has checked the words in every language.</p><p><strong>Nobody checks who joins the group.</strong> Before real use, an NGO or a women's group must run it. While the group is offline or empty, the app shows examples, marked as examples.</p><p>Translation can be wrong. An agreement here is a record of what both said, not a legal contract. For health, police or legal matters, please also ask a person you trust.</p></div></details>
-<details><summary>What leaves the phone?</summary><div><p>In a call, her voice goes to Voqalize. Her words, group messages and owners' replies go to Google Gemini to be sorted and translated, with the names, times and amounts that are needed.</p><p>In a talk between two people, what both say goes the same way.</p><p>The group sees her name, home state, city and work. An owner that one woman shares with another passes through our helper with name and number, and only when she says the owner agreed. Her own number and her places are never sent to the helper. This page has no ads and no tracking.</p></div></details>
-<details><summary>What comes next?</summary><div><p>A partner who checks who joins. "Show my address" in large local letters for the auto driver. Ready questions for the doctor, the landlord and the bank. A photo of a bill, explained. A number to call, for women without a smartphone.</p></div></details>
+<details><summary>How does Voqalize make this work?</summary><div><p>Voqalize carries the live call: it hears her, knows when she has finished, and speaks in her language. It also moves the helper's face.</p><p>Our own helper decides what happens. In a talk between two people it changes its ears, its voice and its face with whose turn it is, notices what was forgotten, and takes a yes from each. "I'll be late" writes to the people who wait. It keeps asking until it knows who, when and how much, and waits for a clear yes.</p><p>A message or a photo she has just shared becomes part of the same call: she says who sent it, hears what is in the way that day, and answers by saying yes.</p></div></details>
+<details><summary>What is not proven yet?</summary><div><p>No woman in this situation has used it in daily life yet. It was tested with computer voices on test phones, and an earlier version with a few calls on a real one. No native speaker has checked the words in every language. Answering on WhatsApp was tested with a stand-in app, not with the real one.</p><p>The voice helper is on a free plan: it talks with one person at a time, and the group starts empty again when it restarts.</p><p><strong>Nobody checks who joins the group.</strong> Before real use, an NGO or a women's group must run it. While the group is offline or empty, the app shows examples, marked as examples.</p><p>Translation can be wrong. An agreement here is a record of what both said, not a legal contract. For health, police or legal matters, please also ask a person you trust.</p></div></details>
+<details><summary>What leaves the phone?</summary><div><p>In a call, her voice goes to Voqalize. Her words, group messages and owners' replies go to Google Gemini to be sorted and translated, with the names, times and amounts that are needed.</p><p>In a talk between two people, what both say goes the same way.</p><p>A photo or a message she shares goes through our helper to Google Gemini as it is, with any number on it. She is told so before her first photo, and asked not to photograph bank cards, Aadhaar or passwords. Our helper does not keep it.</p><p>When she asks "Where am I?" or the way, the map service Mappls gets her position or the name of the place, never her name.</p><p>The group sees her name, home state, city and work. An owner that one woman shares with another passes through our helper with name and number, and only when she says the owner agreed. Her own number and where she is are never sent to the helper. This page has no ads and no tracking.</p></div></details>
+<details><summary>What comes next?</summary><div><p>A partner who checks who joins. Ready questions for the doctor, the landlord and the bank. Pictures and a video in the new look. A number to call, for women without a smartphone.</p></div></details>
 <details><summary>What is it built with?</summary><div><p>Kotlin and Jetpack Compose on Android, and Python with FastAPI for the helper. Voice, speech and the AI face are by <a href="https://voqalize.com">Voqalize</a>. Google Gemini sorts and translates.</p></div></details>
 </div></section>
 </main>
-<footer><div class="in">Made by <a href="https://github.com/harishv27">Harish</a> for the Developers Assemble buildathon by Voqalize, December 2026.</div></footer>
+<footer><div class="in">Made by <a href="https://github.com/harishv27">Harish</a> for the Developers Assemble buildathon by Voqalize, January 2027.</div></footer>
 <script>
 const says = t => document.getElementById("voice").textContent = t;
 const off = "The group and the voice helper are offline right now, so Talk together works only in the video for the moment. The app shows example messages, and late, leave, going home and the salary book work by touch.";

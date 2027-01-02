@@ -1,69 +1,73 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 848" font-family="-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif" role="img" aria-label="Architecture: her phone, Voqalize, the voice helper and Google Gemini"><defs><marker id="1B2A7A" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1B2A7A"/></marker><marker id="FF6B4A" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#FF6B4A"/></marker><marker id="17694A" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#17694A"/></marker></defs><rect width="1280" height="848" rx="24" fill="#fff"/><rect x="24" y="24" width="1232" height="92" rx="20" fill="#FFE9E3" stroke="none" stroke-width="1.5"/>
-<text x="46" y="58" font-size="20" fill="#8E2A12" font-weight="700" text-anchor="start">Two people, one phone</text>
-<text x="46" y="80" font-size="14" fill="#4C5270" font-weight="400" text-anchor="start">She speaks her language, the other person speaks theirs. The other person needs no app.</text>
-<rect x="24" y="176" width="440" height="510" rx="20" fill="#E3E7FA" stroke="none" stroke-width="1.5"/>
-<text x="46" y="210" font-size="20" fill="#1B2A7A" font-weight="700" text-anchor="start">Her Android phone</text>
-<text x="46" y="232" font-size="14" fill="#4C5270" font-weight="400" text-anchor="start">Kotlin, Jetpack Compose. Keeps everything and does every sum</text>
-<rect x="46" y="252" width="396" height="58" rx="10" fill="#fff" stroke="#C9CEE6" stroke-width="1.5"/>
-<text x="60" y="277" font-size="15" fill="#1B2A7A" font-weight="600" text-anchor="start">ui</text>
-<text x="60" y="297" font-size="13" fill="#4C5270" font-weight="400" text-anchor="start">Chats, Today, Book, Talk together</text>
-<rect x="46" y="321" width="396" height="58" rx="10" fill="#fff" stroke="#C9CEE6" stroke-width="1.5"/>
-<text x="60" y="346" font-size="15" fill="#1B2A7A" font-weight="600" text-anchor="start">call</text>
-<text x="60" y="366" font-size="13" fill="#4C5270" font-weight="400" text-anchor="start">the voice call, the phone&#x27;s own voice</text>
-<rect x="46" y="390" width="396" height="58" rx="10" fill="#fff" stroke="#C9CEE6" stroke-width="1.5"/>
-<text x="60" y="415" font-size="15" fill="#1B2A7A" font-weight="600" text-anchor="start">data</text>
-<text x="60" y="435" font-size="13" fill="#4C5270" font-weight="400" text-anchor="start">places, salary book, 11 languages</text>
-<rect x="46" y="459" width="396" height="58" rx="10" fill="#fff" stroke="#C9CEE6" stroke-width="1.5"/>
-<text x="60" y="484" font-size="15" fill="#1B2A7A" font-weight="600" text-anchor="start">together</text>
-<text x="60" y="504" font-size="13" fill="#4C5270" font-weight="400" text-anchor="start">the talk, the agreement, reminders</text>
-<rect x="46" y="528" width="396" height="58" rx="10" fill="#fff" stroke="#C9CEE6" stroke-width="1.5"/>
-<text x="60" y="553" font-size="15" fill="#1B2A7A" font-weight="600" text-anchor="start">texts</text>
-<text x="60" y="573" font-size="13" fill="#4C5270" font-weight="400" text-anchor="start">writes and sends the SMS</text>
-<rect x="46" y="597" width="396" height="58" rx="10" fill="#fff" stroke="#C9CEE6" stroke-width="1.5"/>
-<text x="60" y="622" font-size="15" fill="#1B2A7A" font-weight="600" text-anchor="start">circle  ·  trip</text>
-<text x="60" y="642" font-size="13" fill="#4C5270" font-weight="400" text-anchor="start">the women&#x27;s group  ·  safe on the way</text>
-<rect x="640" y="176" width="616" height="118" rx="20" fill="#FFE9E3" stroke="none" stroke-width="1.5"/>
-<text x="662" y="210" font-size="20" fill="#8E2A12" font-weight="700" text-anchor="start">Voqalize</text>
-<text x="662" y="232" font-size="14" fill="#4C5270" font-weight="400" text-anchor="start">Hears her, speaks to her, handles turns and pauses, moves the face</text>
-<text x="662" y="272" font-size="14" fill="#4C5270" font-weight="400" text-anchor="start">The live voice agent: speech to text, text to speech, WebRTC</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 848" font-family="-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif" role="img" aria-label="Architecture: her phone, Voqalize, the voice helper and Google Gemini"><defs><marker id="17191F" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#17191F"/></marker><marker id="B88600" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#B88600"/></marker><marker id="17694A" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#17694A"/></marker></defs><rect width="1280" height="848" rx="24" fill="#fff"/><rect x="24" y="24" width="1232" height="92" rx="20" fill="#FFF1B8" stroke="none" stroke-width="1.5"/>
+<text x="46" y="58" font-size="20" fill="#6B4700" font-weight="700" text-anchor="start">Two people, one phone</text>
+<text x="46" y="80" font-size="14" fill="#585D69" font-weight="400" text-anchor="start">She speaks her language, the other person speaks theirs. The other person needs no app.</text>
+<rect x="24" y="176" width="440" height="510" rx="20" fill="#E8EAF0" stroke="none" stroke-width="1.5"/>
+<text x="46" y="210" font-size="20" fill="#17191F" font-weight="700" text-anchor="start">Her Android phone</text>
+<text x="46" y="232" font-size="14" fill="#585D69" font-weight="400" text-anchor="start">Kotlin, Jetpack Compose. Keeps everything and does every sum</text>
+<rect x="46" y="252" width="396" height="58" rx="10" fill="#fff" stroke="#D5D8E0" stroke-width="1.5"/>
+<text x="60" y="277" font-size="15" fill="#17191F" font-weight="600" text-anchor="start">ui</text>
+<text x="60" y="297" font-size="13" fill="#585D69" font-weight="400" text-anchor="start">Chats, Today, Book, Talk together</text>
+<rect x="46" y="321" width="396" height="58" rx="10" fill="#fff" stroke="#D5D8E0" stroke-width="1.5"/>
+<text x="60" y="346" font-size="15" fill="#17191F" font-weight="600" text-anchor="start">call</text>
+<text x="60" y="366" font-size="13" fill="#585D69" font-weight="400" text-anchor="start">the voice call, the phone&#x27;s own voice</text>
+<rect x="46" y="390" width="396" height="58" rx="10" fill="#fff" stroke="#D5D8E0" stroke-width="1.5"/>
+<text x="60" y="415" font-size="15" fill="#17191F" font-weight="600" text-anchor="start">data</text>
+<text x="60" y="435" font-size="13" fill="#585D69" font-weight="400" text-anchor="start">places, salary book, 11 languages</text>
+<rect x="46" y="459" width="396" height="58" rx="10" fill="#fff" stroke="#D5D8E0" stroke-width="1.5"/>
+<text x="60" y="484" font-size="15" fill="#17191F" font-weight="600" text-anchor="start">together</text>
+<text x="60" y="504" font-size="13" fill="#585D69" font-weight="400" text-anchor="start">the talk, the agreement, reminders</text>
+<rect x="46" y="528" width="396" height="58" rx="10" fill="#fff" stroke="#D5D8E0" stroke-width="1.5"/>
+<text x="60" y="553" font-size="15" fill="#17191F" font-weight="600" text-anchor="start">texts  ·  see</text>
+<text x="60" y="573" font-size="13" fill="#585D69" font-weight="400" text-anchor="start">writes SMS and WhatsApp  ·  shares a photo or message</text>
+<rect x="46" y="597" width="396" height="58" rx="10" fill="#fff" stroke="#D5D8E0" stroke-width="1.5"/>
+<text x="60" y="622" font-size="15" fill="#17191F" font-weight="600" text-anchor="start">circle  ·  trip</text>
+<text x="60" y="642" font-size="13" fill="#585D69" font-weight="400" text-anchor="start">the women&#x27;s group  ·  safe on the way</text>
+<rect x="640" y="176" width="616" height="118" rx="20" fill="#FFF1B8" stroke="none" stroke-width="1.5"/>
+<text x="662" y="210" font-size="20" fill="#6B4700" font-weight="700" text-anchor="start">Voqalize</text>
+<text x="662" y="232" font-size="14" fill="#585D69" font-weight="400" text-anchor="start">Hears her, speaks to her, handles turns and pauses, moves the face</text>
+<text x="662" y="272" font-size="14" fill="#585D69" font-weight="400" text-anchor="start">The live voice agent: speech to text, text to speech, WebRTC</text>
 <rect x="640" y="372" width="616" height="218" rx="20" fill="#DDEFE6" stroke="none" stroke-width="1.5"/>
 <text x="662" y="406" font-size="20" fill="#17694A" font-weight="700" text-anchor="start">Voice helper</text>
-<text x="662" y="428" font-size="14" fill="#4C5270" font-weight="400" text-anchor="start">Python, FastAPI. The agent&#x27;s brain. Holds the keys. Stores only the women&#x27;s group</text>
-<rect x="662" y="446" width="184" height="58" rx="10" fill="#fff" stroke="#C9CEE6" stroke-width="1.5"/>
-<text x="676" y="471" font-size="15" fill="#1B2A7A" font-weight="600" text-anchor="start">brain.py</text>
-<text x="676" y="491" font-size="13" fill="#4C5270" font-weight="400" text-anchor="start">joins it to the call</text>
-<rect x="856" y="446" width="184" height="58" rx="10" fill="#fff" stroke="#C9CEE6" stroke-width="1.5"/>
-<text x="870" y="471" font-size="15" fill="#1B2A7A" font-weight="600" text-anchor="start">say.py</text>
-<text x="870" y="491" font-size="13" fill="#4C5270" font-weight="400" text-anchor="start">decides and answers</text>
-<rect x="1050" y="446" width="184" height="58" rx="10" fill="#fff" stroke="#C9CEE6" stroke-width="1.5"/>
-<text x="1064" y="471" font-size="15" fill="#1B2A7A" font-weight="600" text-anchor="start">day.py</text>
-<text x="1064" y="491" font-size="13" fill="#4C5270" font-weight="400" text-anchor="start">times and texts</text>
-<rect x="662" y="512" width="184" height="58" rx="10" fill="#fff" stroke="#C9CEE6" stroke-width="1.5"/>
-<text x="676" y="537" font-size="15" fill="#1B2A7A" font-weight="600" text-anchor="start">deal.py</text>
-<text x="676" y="557" font-size="13" fill="#4C5270" font-weight="400" text-anchor="start">the agreement</text>
-<rect x="856" y="512" width="184" height="58" rx="10" fill="#fff" stroke="#C9CEE6" stroke-width="1.5"/>
-<text x="870" y="537" font-size="15" fill="#1B2A7A" font-weight="600" text-anchor="start">two.py</text>
-<text x="870" y="557" font-size="13" fill="#4C5270" font-weight="400" text-anchor="start">carries words across</text>
-<rect x="1050" y="512" width="184" height="58" rx="10" fill="#fff" stroke="#C9CEE6" stroke-width="1.5"/>
-<text x="1064" y="537" font-size="15" fill="#1B2A7A" font-weight="600" text-anchor="start">circle.py</text>
-<text x="1064" y="557" font-size="13" fill="#4C5270" font-weight="400" text-anchor="start">the women&#x27;s group</text>
-<rect x="640" y="650" width="616" height="78" rx="20" fill="#F1F2F8" stroke="none" stroke-width="1.5"/>
-<text x="662" y="684" font-size="20" fill="#1B2A7A" font-weight="700" text-anchor="start">Google Gemini</text>
-<text x="662" y="706" font-size="14" fill="#4C5270" font-weight="400" text-anchor="start">Only sorts what she meant and translates. It never decides, counts or sends</text>
-<rect x="24" y="746" width="440" height="78" rx="20" fill="#F1F2F8" stroke="none" stroke-width="1.5"/>
-<text x="46" y="780" font-size="20" fill="#1B2A7A" font-weight="700" text-anchor="start">The owner&#x27;s or family&#x27;s phone</text>
-<text x="46" y="802" font-size="14" fill="#4C5270" font-weight="400" text-anchor="start">Any phone. A normal SMS in their own language</text>
-<path d="M244 120L244 172" stroke="#1B2A7A" stroke-width="2.5" fill="none" marker-end="url(#1B2A7A)" marker-start="url(#1B2A7A)"/>
-<path d="M468 232L636 232" stroke="#FF6B4A" stroke-width="2.5" fill="none" marker-end="url(#FF6B4A)" marker-start="url(#FF6B4A)"/>
-<text x="552" y="220" font-size="14" fill="#1B2A7A" font-weight="600" text-anchor="middle">her voice</text>
-<text x="552" y="256" font-size="13" fill="#4C5270" font-weight="400" text-anchor="middle">live audio</text>
-<path d="M948 298L948 368" stroke="#FF6B4A" stroke-width="2.5" fill="none" marker-end="url(#FF6B4A)" marker-start="url(#FF6B4A)"/>
-<text x="964" y="338" font-size="14" fill="#1B2A7A" font-weight="600" text-anchor="start">her words, and what to say and show</text>
-<path d="M468 480L636 480" stroke="#1B2A7A" stroke-width="2.5" fill="none" marker-end="url(#1B2A7A)" marker-start="url(#1B2A7A)"/>
-<text x="552" y="468" font-size="13" fill="#1B2A7A" font-weight="600" text-anchor="middle">start, group, translate</text>
-<text x="552" y="504" font-size="13" fill="#4C5270" font-weight="400" text-anchor="middle">HTTPS</text>
-<path d="M948 594L948 646" stroke="#1B2A7A" stroke-width="2.5" fill="none" marker-end="url(#1B2A7A)" marker-start="url(#1B2A7A)"/>
-<text x="964" y="625" font-size="14" fill="#1B2A7A" font-weight="600" text-anchor="start">what was said, as text</text>
+<text x="662" y="428" font-size="14" fill="#585D69" font-weight="400" text-anchor="start">Python, FastAPI. The agent&#x27;s brain. Holds the keys. Stores only the women&#x27;s group</text>
+<rect x="662" y="446" width="136" height="58" rx="10" fill="#fff" stroke="#D5D8E0" stroke-width="1.5"/>
+<text x="676" y="471" font-size="15" fill="#17191F" font-weight="600" text-anchor="start">brain.py</text>
+<text x="676" y="491" font-size="13" fill="#585D69" font-weight="400" text-anchor="start">joins it to the call</text>
+<rect x="806" y="446" width="136" height="58" rx="10" fill="#fff" stroke="#D5D8E0" stroke-width="1.5"/>
+<text x="820" y="471" font-size="15" fill="#17191F" font-weight="600" text-anchor="start">say.py</text>
+<text x="820" y="491" font-size="13" fill="#585D69" font-weight="400" text-anchor="start">decides, answers</text>
+<rect x="950" y="446" width="136" height="58" rx="10" fill="#fff" stroke="#D5D8E0" stroke-width="1.5"/>
+<text x="964" y="471" font-size="15" fill="#17191F" font-weight="600" text-anchor="start">day.py</text>
+<text x="964" y="491" font-size="13" fill="#585D69" font-weight="400" text-anchor="start">times and texts</text>
+<rect x="1094" y="446" width="136" height="58" rx="10" fill="#fff" stroke="#D5D8E0" stroke-width="1.5"/>
+<text x="1108" y="471" font-size="15" fill="#17191F" font-weight="600" text-anchor="start">deal.py</text>
+<text x="1108" y="491" font-size="13" fill="#585D69" font-weight="400" text-anchor="start">the agreement</text>
+<rect x="662" y="512" width="136" height="58" rx="10" fill="#fff" stroke="#D5D8E0" stroke-width="1.5"/>
+<text x="676" y="537" font-size="15" fill="#17191F" font-weight="600" text-anchor="start">two.py</text>
+<text x="676" y="557" font-size="13" fill="#585D69" font-weight="400" text-anchor="start">carries words</text>
+<rect x="806" y="512" width="136" height="58" rx="10" fill="#fff" stroke="#D5D8E0" stroke-width="1.5"/>
+<text x="820" y="537" font-size="15" fill="#17191F" font-weight="600" text-anchor="start">circle.py</text>
+<text x="820" y="557" font-size="13" fill="#585D69" font-weight="400" text-anchor="start">women&#x27;s group</text>
+<rect x="950" y="512" width="136" height="58" rx="10" fill="#fff" stroke="#D5D8E0" stroke-width="1.5"/>
+<text x="964" y="537" font-size="15" fill="#17191F" font-weight="600" text-anchor="start">see.py</text>
+<text x="964" y="557" font-size="13" fill="#585D69" font-weight="400" text-anchor="start">reads photos</text>
+<rect x="640" y="650" width="616" height="78" rx="20" fill="#F4F5F7" stroke="none" stroke-width="1.5"/>
+<text x="662" y="684" font-size="20" fill="#17191F" font-weight="700" text-anchor="start">Google Gemini</text>
+<text x="662" y="706" font-size="14" fill="#585D69" font-weight="400" text-anchor="start">Sorts what she meant, translates, reads photos. It never decides, counts or sends</text>
+<rect x="24" y="746" width="440" height="78" rx="20" fill="#F4F5F7" stroke="none" stroke-width="1.5"/>
+<text x="46" y="780" font-size="20" fill="#17191F" font-weight="700" text-anchor="start">The owner&#x27;s or family&#x27;s phone</text>
+<text x="46" y="802" font-size="14" fill="#585D69" font-weight="400" text-anchor="start">Any phone. A normal SMS in their own language, or WhatsApp</text>
+<path d="M244 120L244 172" stroke="#17191F" stroke-width="2.5" fill="none" marker-end="url(#17191F)" marker-start="url(#17191F)"/>
+<path d="M468 232L636 232" stroke="#B88600" stroke-width="2.5" fill="none" marker-end="url(#B88600)" marker-start="url(#B88600)"/>
+<text x="552" y="220" font-size="14" fill="#17191F" font-weight="600" text-anchor="middle">her voice</text>
+<text x="552" y="256" font-size="13" fill="#585D69" font-weight="400" text-anchor="middle">live audio</text>
+<path d="M948 298L948 368" stroke="#B88600" stroke-width="2.5" fill="none" marker-end="url(#B88600)" marker-start="url(#B88600)"/>
+<text x="964" y="338" font-size="14" fill="#17191F" font-weight="600" text-anchor="start">her words, and what to say and show</text>
+<path d="M468 480L636 480" stroke="#17191F" stroke-width="2.5" fill="none" marker-end="url(#17191F)" marker-start="url(#17191F)"/>
+<text x="552" y="468" font-size="13" fill="#17191F" font-weight="600" text-anchor="middle">start, group, translate</text>
+<text x="552" y="504" font-size="13" fill="#585D69" font-weight="400" text-anchor="middle">HTTPS</text>
+<path d="M948 594L948 646" stroke="#17191F" stroke-width="2.5" fill="none" marker-end="url(#17191F)" marker-start="url(#17191F)"/>
+<text x="964" y="625" font-size="14" fill="#17191F" font-weight="600" text-anchor="start">what was said, and what she shares</text>
 <path d="M244 690L244 742" stroke="#17694A" stroke-width="2.5" fill="none" marker-end="url(#17694A)" marker-start="url(#17694A)"/>
-<text x="260" y="721" font-size="14" fill="#17694A" font-weight="600" text-anchor="start">after her yes, from her own SIM</text>
-<text x="1256" y="800" font-size="15" fill="#1B2A7A" font-weight="600" text-anchor="end">Her own number and where she is never go to the helper or the AI.</text></svg>
+<text x="260" y="721" font-size="14" fill="#17694A" font-weight="600" text-anchor="start">only after her yes</text>
+<text x="1256" y="772" font-size="15" fill="#585D69" font-weight="400" text-anchor="end">Mappls, the map, gets her position only when she asks.</text>
+<text x="1256" y="800" font-size="15" fill="#17191F" font-weight="600" text-anchor="end">Her own number and where she is never go to the helper or the AI.</text></svg>
